@@ -60,40 +60,10 @@
 
 ### 解答 2.1
 
-(1) 设 $\left(x_1,y_1\right),\left(x_2,y_2\right)\in{}A$, $t\in\left[0,1\right]$. 则
+(1) $I\times{}I$ 上最自然的拓扑即乘积拓扑. 由**定义 2.3 (凸集)**, 设 $\left(x_1,y_1\right),\left(x_2,y_2\right)\in{}A$, $t\in\left[0,1\right]$. 则 $\left(1-t\right)x_1+tx_2<\left(1-t\right)y_1+ty_2$, 故 $(\left(1-t\right)x_1+tx_2,\left(1-t\right)y_1+ty_2)\in{}A$, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通. $\blacksquare$
 
-$$
-\left(1-t\right)x_1+tx_2<\left(1-t\right)y_1+ty_2
-$$
+(2) $f$ 可微故 $F\left(x,y\right)=\frac{f\left(x\right)-f\left(y\right)}{x-y}$ 连续. 由 (2) 知 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F\left(A\right)$ 连通. $\blacksquare$
 
-是 $x_1<{}y_1$ 与 $x_2<{}y_2$ 的非负系数加权和, 故组合点属于 $A$. 由**定义 2.3 (凸集)**, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通.
+(3) ($\Gamma\subset{}f'\left(I\right)$) 由微分中值定理, 存在 $c\in\left(x,y\right)\in{}A\subset{}I$ 使 $F\left(x,y\right)=\frac{f\left(x\right)-f\left(y\right)}{x-y}=f'\left(c\right)$, 故 $\Gamma\subset{}f'\left(I\right)$. $\blacksquare$ ($f'\left(I\right)\subset\overline{\Gamma}$) 设 $x\in{}I$. 由导数定义, 存在 $y_n\in{}I\setminus\left\{x\right\}$ 使 $y_n\to{}x$ 使得 $f'\left(x\right)=\lim_{n\to\infty}\frac{f\left(x\right)-f\left(y_n\right)}{x-y_n}=\lim_{n\to\infty}F\left(x,y_n\right)\in\overline{\Gamma}$. $\blacksquare$
 
-$\blacksquare$
-
-(2) $f$ 可微故连续, 于是 $\left(x,y\right)\mapsto{}f\left(x\right)-f\left(y\right)$ 连续 (**命题 1.14 (连续函数构成代数)**), $\left(x,y\right)\mapsto{}x-y$ 连续. 在 $A$ 上 $x-y\neq0$, 而 $t\mapsto\frac{1}{t}$ 在 $\mathbb{R}-\left\{0\right\}$ 上连续, 故 $\left(x,y\right)\mapsto\frac{1}{x-y}$ 连续 (**命题 1.9 (连续的复合与基上的判定)**). 再由**命题 1.14 (连续函数构成代数)**, $F$ 是二者之积, 故连续. 定义域 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F\left(A\right)$ 连通.
-
-$\blacksquare$
-
-(3) 设 $x<{}y$ 属于 $I$. 由微分中值定理, 存在 $c\in\left(x,y\right)\subset{}I$ 使
-
-$$
-F\left(x,y\right)=\frac{f\left(x\right)-f\left(y\right)}{x-y}=f'\left(c\right),
-$$
-
-故 $\Gamma\subset{}f'\left(I\right)$.
-
-反之设 $x\in{}I$. 取 $y_n\in{}I-\left\{x\right\}$ 使 $y_n\to{}x$, 由导数定义
-
-$$
-F\left(x,y_n\right)=\frac{f\left(x\right)-f\left(y_n\right)}{x-y_n}\longrightarrow{}f'\left(x\right).
-$$
-
-若 $f'\left(x\right)\notin\overline{\Gamma}$, 由**定义 1.11 (闭包, 内部与边界)**, $\overline{\Gamma}$ 闭故 $\mathbb{R}-\overline{\Gamma}$ 开, 于是存在 $\varepsilon>0$ 使 $\left(f'\left(x\right)-\varepsilon,f'\left(x\right)+\varepsilon\right)\subset\mathbb{R}-\overline{\Gamma}$. 但由**定义 1.15 (邻域与序列收敛)**, 该邻域含 $F\left(x,y_n\right)\in\Gamma\subset\overline{\Gamma}$ 对充分大的 $n$, 矛盾. 故 $f'\left(x\right)\in\overline{\Gamma}$.
-
-$\blacksquare$
-
-(4) 由第 (2) 小题与**定理 2.6 (夹逼与闭包保持连通)**, $\overline{\Gamma}$ 连通, 由**命题 1.1 ($\mathbb{R}$ 中的连通集与紧集)** 它是区间.
-
-设 $a<{}b$ 属于 $f'\left(I\right)$, $c\in\left(a,b\right)$ 而 $c\notin{}f'\left(I\right)$. 由第 (3) 小题, $\Gamma\subset{}f'\left(I\right)\subset\mathbb{R}-\left\{c\right\}=\left(-\infty,c\right)\cup\left(c,+\infty\right)$, 右端是两个不交开集之并, 故由**定义 2.1 (连通空间)** 与 $\Gamma$ 连通, $\Gamma$ 落在其中一个, 设 $\Gamma\subset\left(-\infty,c\right)$. 集合 $\left(-\infty,c\right]$ 闭, 由**定义 1.11 (闭包, 内部与边界)** $\overline{\Gamma}\subset\left(-\infty,c\right]$, 于是 $f'\left(I\right)\subset\left(-\infty,c\right]$, 与 $b>c$ 矛盾. 故 $f'\left(I\right)$ 中任意两点的中间点仍属于它, 由**命题 1.1 ($\mathbb{R}$ 中的连通集与紧集)** 它是区间.
-
-$\blacksquare$
+(4) 由 (3), $\Gamma$ 与 $\overline{\Gamma}$ 均是区间, 则 $f'\left(I\right)$ 也是区间. $\blacksquare$
