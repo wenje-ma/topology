@@ -24,9 +24,9 @@
 > 
 > 若 $X$ 紧, 则 $X$ 的每个闭子集紧. (讲义第 3 讲, p6)
 
-> **定理 3.4 (豪斯多夫空间中紧集闭)**
+> **定理 3.4 (Hausdorff 空间中紧集闭)**
 > 
-> 若 $X$ 是豪斯多夫空间, 则 $X$ 的每个紧子集闭. (讲义第 3 讲, p7)
+> 若 $X$ 是 Hausdorff 空间, 则 $X$ 的每个紧子集闭. (讲义第 3 讲, p7)
 
 > **定理 3.5 (有限交性质)**
 > 
@@ -40,15 +40,9 @@
 > 
 > 紧集上的连续实值函数取到最大值与最小值. (讲义第 3 讲, p11)
 
-## 5.1 (紧凸集上连续仿射映射的不动点: 角谷-马尔可夫定理)
+## 5.1 (紧凸集上连续仿射映射的不动点: 角谷-Markov 定理)
 
-设 $E$ 为一个有限维的 $\mathbb{R}$ 线性空间, $K$ 为 $E$ 的一个非空紧凸集. 设 $u:E\to{}E$ 是线性映射, 且 $u\left(K\right)\subset{}K$. 对任意 $n\ge1$, 定义
-
-$$
-u_n=\frac{1}{n}\left(\operatorname{Id}_E+u+u^2+\cdots+u^{n-1}\right),
-$$
-
-其中 $\operatorname{Id}_E$ 是 $E$ 上的恒同映射.
+设 $E$ 为一个有限维的 $\mathbb{R}$ 线性空间, $K$ 为 $E$ 的一个非空紧凸集. 设 $u:E\to{}E$ 是线性映射, 且 $u\left(K\right)\subset{}K$. 对任意 $n\ge1$, 定义 $u_n=\frac{1}{n}\left(\operatorname{Id}_E+u+u^2+\cdots+u^{n-1}\right)$, 其中 $\operatorname{Id}_E$ 是 $E$ 上的恒同映射.
 
 (0) 证明 $u$ 是连续的;
 
@@ -66,14 +60,14 @@ $$
 
 ### 解答 5.1
 
-(0) 在有限维的 $\mathbb{R}$ 线性空间 $E$ 中, 设 $x,y\in{}E$, 则线性映射 $u$ 满足 $\|u(x)-u(y)\|=\|u(x-y)\|\le\|u\|\|x-y\|$, 这正是利普西茨连续, 故连续. $\blacksquare$
+(0) 在有限维的 $\mathbb{R}$ 线性空间 $E$ 中, 设 $x,y\in{}E$, 则线性映射 $u$ 满足 $\left\|u\left(x\right)-u\left(y\right)\right\|=\left\|u\left(x-y\right)\right\|\le\left\|u\right\|\left\|x-y\right\|$, 这正是利普西茨连续, 故连续. $\blacksquare$
 
 (1) 由 (0) 与连续函数的复合连续, $u_n$ 连续; $K$ 紧, 由**定理 3.2 (连续像紧)** $u_n\left(K\right)$ 紧. $\blacksquare$ $u_n\left(x\right)$ 是 $K$ 中 $n$ 个点的凸组合, 由**定义 2.3 (凸集)** $u_n\left(x\right)\in{}K$, 则 $u_n\left(K\right)$ 是凸集合. $\blacksquare$
 
-(2) 依据 $u_n$ 的定义, $u_4\left(x\right)=\frac{1}{4}\left(x+u\left(x\right)+u^2\left(x\right)+u^3\left(x\right)\right)=\frac{1}{2}\left(u_2\left(x\right)+u_2\left(u^2\left(x\right)\right)\right)$. 由 (1) $u_2\left(K\right)$, $u_4(K)$ 凸, 于是 $u_4\left(x\right)\in{}u_2\left(K\right)$. 故 $u_4\left(K\right)\subset{}u_2\left(K\right)$. $\blacksquare$
+(2) 依据 $u_n$ 的定义, $u_4\left(x\right)=\frac{1}{4}\left(x+u\left(x\right)+u^2\left(x\right)+u^3\left(x\right)\right)=\frac{1}{2}\left(u_2\left(x\right)+u_2\left(u^2\left(x\right)\right)\right)$. 由 (1) $u_2\left(K\right)$, $u_4\left(K\right)$ 凸, 于是 $u_4\left(x\right)\in{}u_2\left(K\right)$. 故 $u_4\left(K\right)\subset{}u_2\left(K\right)$. $\blacksquare$
 
-(3) 一般地证明 $u_{mn}\left(K\right)\subset{}u_n\left(K\right)$ 对 $m,n\ge1$ 成立. 对 $x\in{}E$, $u_{mn}(x)=\frac1{mn}\sum_{k=0}^{mn-1}u^k(x)=\frac1{mn}\sum_{j=0}^{m-1}\sum_{t=0}^{n-1}u^{jn+t}(x)=\frac1m\sum_{j=0}^{m-1}(\frac1n\sum_{t=0}^{n-1}u^t(u^{jn}(x)))=\frac1m\sum_{j=0}^{m-1}u_n(u^{jn}(x))$. 若 $x\in{}K$, 则 $u^{jn}\left(x\right)\in{}K$; 由 (1) 知 $u_n\left(K\right)$ 凸. 取 $m=n!$ 即证毕. $\blacksquare$
+(3) 一般地证明 $u_{mn}\left(K\right)\subset{}u_n\left(K\right)$ 对 $m,n\ge1$ 成立. 对 $x\in{}E$, $u_{mn}\left(x\right)=\frac1{mn}\sum_{k=0}^{mn-1}u^k\left(x\right)=\frac1{mn}\sum_{j=0}^{m-1}\sum_{t=0}^{n-1}u^{jn+t}\left(x\right)=\frac1m\sum_{j=0}^{m-1}\left(\frac1n\sum_{t=0}^{n-1}u^t\left(u^{jn}\left(x\right)\right)\right)=\frac1m\sum_{j=0}^{m-1}u_n\left(u^{jn}\left(x\right)\right)$. 若 $x\in{}K$, 则 $u^{jn}\left(x\right)\in{}K$; 由 (1) 知 $u_n\left(K\right)$ 凸. 取 $m=n!$ 即证毕. $\blacksquare$
 
-(4) 记 $G_n=u_{n!}\left(K\right)$. 由 (3) 知 $\left\{G_n\right\}$ 递减, 每个 $G_n$ 由 (1) 知其紧且非空, 凸. 赋范空间是豪斯多夫空间, 故由**定理 3.4 (豪斯多夫空间中紧集闭)** 每个 $G_n$ 闭. 递减闭集族具有有限交性质, 由**定理 3.5 (有限交性质)** $\bigcap_nG_n$ 非空. 而紧与凸易证其继承. $\blacksquare$ 由 (3) 知 $\bigcap_{n}u_{n!}\left(K\right)\subset\bigcap_nu_n\left(K\right)$; 反向包含由 $\left\{n!\right\}\subset\mathbb{N}$ 故显易证. $\blacksquare$
+(4) 记 $G_n=u_{n!}\left(K\right)$. 由 (3) 知 $\left\{G_n\right\}$ 递减, 每个 $G_n$ 由 (1) 知其紧且非空, 凸. 赋范空间是 Hausdorff 空间, 故由**定理 3.4 (Hausdorff 空间中紧集闭)** 每个 $G_n$ 闭. 递减闭集族具有有限交性质, 由**定理 3.5 (有限交性质)** $\bigcap_nG_n$ 非空. 而紧与凸易证其继承. $\blacksquare$ 由 (3) 知 $\bigcap_{n}u_{n!}\left(K\right)\subset\bigcap_nu_n\left(K\right)$; 反向包含由 $\left\{n!\right\}\subset\mathbb{N}$ 故显易证. $\blacksquare$
 
 (5) 设 $x\in\bigcap_nu_n\left(K\right)$. 由 $u_1=\operatorname{Id}_E$ 与第 (4) 小题的等式, $x\in{}K$. 对每个 $n$ 存在 $y_n\in{}K$ 使 $x=u_n\left(y_n\right)=\frac{1}{n}\sum_{k=0}^{n-1}u^k\left(y_n\right)$, 于是 $x-u\left(x\right)=\frac{1}{n}\left(y_n-u^n\left(y_n\right)\right)$. 两端取范数, 由 $y_n,u^n\left(y_n\right)\in{}K$ 与**定理 3.7 (紧集上的极值)** (函数 $\left|\cdot\right|$ 在 $K$ 上有上界 $M$) 得 $\left|x-u\left(x\right)\right|\le\frac{2M}{n}\to0$. $\blacksquare$

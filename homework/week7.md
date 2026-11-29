@@ -36,7 +36,7 @@
 
 (2) 证明所有 $F_n$ 的并包含 $\left(0,\infty\right)$;
 
-(3) 利用贝尔纲定理证明 $\lim_{x\to\infty}f\left(x\right)=0$.
+(3) 利用 Baire 纲定理证明 $\lim_{x\to\infty}f\left(x\right)=0$.
 
 2024 年卷 A 题四.
 

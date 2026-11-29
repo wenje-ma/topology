@@ -16,13 +16,13 @@
 > 
 > 连续双射 $f:X\to{}Y$ 若其逆也连续, 称为同胚; $x\mapsto{}px$ ($p>0$) 是 $\mathbb{R}$ 的自同胚. (讲义第 1 讲, p15)
 
-> **定义 4.4 (柯西列)**
+> **定义 4.4 (Cauchy 列)**
 > 
-> 度量空间中的序列 $\left\{x_i\right\}$ 称为柯西列, 若 $\lim_{i,j\to\infty}d\left(x_i,x_j\right)=0$. (讲义第 4 讲, p6)
+> 度量空间中的序列 $\left\{x_i\right\}$ 称为 Cauchy 列, 若 $\lim_{i,j\to\infty}d\left(x_i,x_j\right)=0$. (讲义第 4 讲, p6)
 
 > **定义 4.5 (完备度量空间)**
 > 
-> 每个柯西列都收敛 (极限属于该空间) 的度量空间称为完备的. (讲义第 4 讲, p6)
+> 每个 Cauchy 列都收敛 (极限属于该空间) 的度量空间称为完备的. (讲义第 4 讲, p6)
 
 > **定理 4.6 (完备空间的闭子集完备)**
 > 
@@ -68,7 +68,7 @@ $$
 
 $\blacksquare$
 
-(3) 取 $x_n=n$. 对 $m,n$ 有 $\delta\left(x_n,x_m\right)=\left|\frac{1}{n}-\frac{1}{m}\right|\to0$ ($m,n\to\infty$), 故 $\left\{x_n\right\}$ 是柯西列 (**定义 4.4 (柯西列)**). 若它在 $\left(0,\infty\right)$ 中 $\delta$-收敛到 $x$, 则 $\frac{1}{n}=\phi\left(x_n\right)\to\phi\left(x\right)=\frac{1}{x}$ (由 $\phi$ 连续), 但 $\frac{1}{n}\to0$, 故 $\frac{1}{x}=0$, 不可能. 故 $\left(\left(0,\infty\right),\delta\right)$ 不完备 (**定义 4.5 (完备度量空间)**).
+(3) 取 $x_n=n$. 对 $m,n$ 有 $\delta\left(x_n,x_m\right)=\left|\frac{1}{n}-\frac{1}{m}\right|\to0$ ($m,n\to\infty$), 故 $\left\{x_n\right\}$ 是 Cauchy 列 (**定义 4.4 (Cauchy 列)**). 若它在 $\left(0,\infty\right)$ 中 $\delta$-收敛到 $x$, 则 $\frac{1}{n}=\phi\left(x_n\right)\to\phi\left(x\right)=\frac{1}{x}$ (由 $\phi$ 连续), 但 $\frac{1}{n}\to0$, 故 $\frac{1}{x}=0$, 不可能. 故 $\left(\left(0,\infty\right),\delta\right)$ 不完备 (**定义 4.5 (完备度量空间)**).
 
 $\blacksquare$
 
@@ -78,6 +78,6 @@ $$
 \delta\left(x,y\right)=\left|\phi\left(x\right)-\phi\left(y\right)\right|,
 $$
 
-即 $\phi$ 是 $\left(\left(0,1\right],\delta\right)$ 到 $\left(\left[1,\infty\right),\left|\cdot\right|\right)$ 的等距双射. $\left[1,\infty\right)$ 在 $\mathbb{R}$ 中闭, 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 与**定理 4.6 (完备空间的闭子集完备)** 它完备. 设 $\left\{x_n\right\}$ 在 $\delta$ 下柯西, 则 $\left\{\phi\left(x_n\right)\right\}$ 在 $\left[1,\infty\right)$ 中柯西 (**定义 4.4 (柯西列)**), 故 $\phi\left(x_n\right)\to{}u\in\left[1,\infty\right)$; 由 $\phi^{-1}$ 连续, $x_n=\phi^{-1}\left(\phi\left(x_n\right)\right)\to\phi^{-1}\left(u\right)\in\left(0,1\right]$, 且 $\delta\left(x_n,\phi^{-1}\left(u\right)\right)=\left|\phi\left(x_n\right)-u\right|\to0$. 故 $\left(\left(0,1\right],\delta\right)$ 完备.
+即 $\phi$ 是 $\left(\left(0,1\right],\delta\right)$ 到 $\left(\left[1,\infty\right),\left|\cdot\right|\right)$ 的等距双射. $\left[1,\infty\right)$ 在 $\mathbb{R}$ 中闭, 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 与**定理 4.6 (完备空间的闭子集完备)** 它完备. 设 $\left\{x_n\right\}$ 在 $\delta$ 下 Cauchy, 则 $\left\{\phi\left(x_n\right)\right\}$ 在 $\left[1,\infty\right)$ 中 Cauchy (**定义 4.4 (Cauchy 列)**), 故 $\phi\left(x_n\right)\to{}u\in\left[1,\infty\right)$; 由 $\phi^{-1}$ 连续, $x_n=\phi^{-1}\left(\phi\left(x_n\right)\right)\to\phi^{-1}\left(u\right)\in\left(0,1\right]$, 且 $\delta\left(x_n,\phi^{-1}\left(u\right)\right)=\left|\phi\left(x_n\right)-u\right|\to0$. 故 $\left(\left(0,1\right],\delta\right)$ 完备.
 
 $\blacksquare$

@@ -1,12 +1,12 @@
 # week11
 
-> **定义 4.4 (柯西列)**
+> **定义 4.4 (Cauchy 列)**
 > 
-> 度量空间中的序列 $\left\{x_i\right\}$ 称为柯西列, 若 $\lim_{i,j\to\infty}d\left(x_i,x_j\right)=0$. (讲义第 4 讲, p6)
+> 度量空间中的序列 $\left\{x_i\right\}$ 称为 Cauchy 列, 若 $\lim_{i,j\to\infty}d\left(x_i,x_j\right)=0$. (讲义第 4 讲, p6)
 
 > **定义 4.5 (完备度量空间)**
 > 
-> 每个柯西列都收敛 (极限属于该空间) 的度量空间称为完备的. (讲义第 4 讲, p6)
+> 每个 Cauchy 列都收敛 (极限属于该空间) 的度量空间称为完备的. (讲义第 4 讲, p6)
 
 ## 11.1 (绝对收敛级数与完备性)
 
@@ -14,7 +14,7 @@
 
 (1) 证明如果 $E$ 是完备的, 那么所有绝对收敛的级数 $\sum_{n\ge0}u_n$ 都是收敛的;
 
-(2) 现在不假设 $E$ 是完备的, 但假设 $E$ 中所有绝对收敛级数都是收敛的. 设 $S_n$ 是 $E$ 中的柯西列. 证明可以用归纳法找出 $\phi\left(1\right)<\phi\left(2\right)<\cdots$ 使得 $\forall{}n\ge\phi\left(k\right)$, $\left|S_n-S_{\phi\left(k\right)}\right|<2^{-k}$;
+(2) 现在不假设 $E$ 是完备的, 但假设 $E$ 中所有绝对收敛级数都是收敛的. 设 $S_n$ 是 $E$ 中的 Cauchy 列. 证明可以用归纳法找出 $\phi\left(1\right)<\phi\left(2\right)<\cdots$ 使得 $\forall{}n\ge\phi\left(k\right)$, $\left|S_n-S_{\phi\left(k\right)}\right|<2^{-k}$;
 
 (3) 定义 $u_k=S_{\phi\left(k+1\right)}-S_{\phi\left(k\right)}$, 证明在第 (2) 小题的条件下 $E$ 是完备的.
 
@@ -28,11 +28,11 @@ $$
 \left|S_m-S_n\right|=\left|\sum_{k=n+1}^{m}u_k\right|\le\sum_{k=n+1}^{m}\left|u_k\right|<\epsilon,
 $$
 
-故 $\left\{S_n\right\}$ 是柯西列 (**定义 4.4 (柯西列)**), 由 $E$ 完备 (**定义 4.5 (完备度量空间)**) 它收敛, 即级数收敛.
+故 $\left\{S_n\right\}$ 是 Cauchy 列 (**定义 4.4 (Cauchy 列)**), 由 $E$ 完备 (**定义 4.5 (完备度量空间)**) 它收敛, 即级数收敛.
 
 $\blacksquare$
 
-(2) 记 $N_k$ 为使得 $n,m\ge{}N_k$ 时 $\left|S_n-S_m\right|<2^{-\left(k+1\right)}$ 的整数, 它存在因 $\left\{S_n\right\}$ 柯西 (**定义 4.4 (柯西列)**). 令 $\phi\left(1\right)=N_1$, 并归纳地令
+(2) 记 $N_k$ 为使得 $n,m\ge{}N_k$ 时 $\left|S_n-S_m\right|<2^{-\left(k+1\right)}$ 的整数, 它存在因 $\left\{S_n\right\}$ Cauchy (**定义 4.4 (Cauchy 列)**). 令 $\phi\left(1\right)=N_1$, 并归纳地令
 
 $$
 \phi\left(k+1\right)=\max\left\{\phi\left(k\right)+1,N_{k+1}\right\},
@@ -60,6 +60,6 @@ $$
 \left|S_n-S\right|\le\left|S_n-S_{\phi\left(K\right)}\right|+\left|S_{\phi\left(K\right)}-S\right|<2^{-K}+\frac{\epsilon}{2}<\epsilon,
 $$
 
-故 $S_n\to{}S$. 于是 $E$ 中每个柯西列收敛, 由**定义 4.5 (完备度量空间)** $E$ 完备.
+故 $S_n\to{}S$. 于是 $E$ 中每个 Cauchy 列收敛, 由**定义 4.5 (完备度量空间)** $E$ 完备.
 
 $\blacksquare$

@@ -59,11 +59,7 @@
 
 ## 3.2 (紧凸集上非扩张映射的不动点)
 
-考虑一个赋范线性空间 $E$ 及其中的一个紧致的子集 $K\subset{}E$. 假设 $K$ 还是凸的. 假设 $f:K\to{}K$ 是一个连续映射并且对于任意 $x,y\in{}K$,
-
-$$
-\left|f\left(x\right)-f\left(y\right)\right|\le\left|x-y\right|.
-$$
+考虑一个赋范线性空间 $E$ 及其中的一个紧致的子集 $K\subset{}E$. 假设 $K$ 还是凸的. 假设 $f:K\to{}K$ 是一个连续映射并且对于任意 $x,y\in{}K$, $\left|f\left(x\right)-f\left(y\right)\right|\le\left|x-y\right|$.
 
 (1) 证明如果条件改为对任意 $x,y\in{}K$ 有 $\left|f\left(x\right)-f\left(y\right)\right|<\left|x-y\right|$, 那么 $f$ 一定至少有一个不动点;
 
@@ -79,4 +75,4 @@ $$
 
 (2) 由**定义 2.3 (凸集)**, $K$ 凸, 而 $f_n\left(x\right)$ 是 $a$ 与 $f\left(x\right)$ 的凸组合, 故 $f_n\left(x\right)\in{}K$. 又 $\left|f_n\left(x\right)-f_n\left(y\right)\right|=\left(1-\frac{1}{n}\right)\left|f\left(x\right)-f\left(y\right)\right|\le\left(1-\frac{1}{n}\right)\left|x-y\right|<\left|x-y\right|$ 对 $x\neq{}y$ 成立, 由 (1) 得 $f_n$ 有不动点 $x_n\in{}K$. $\blacksquare$
 
-(3) 由**定理 4.3 (度量空间中紧与序列紧)**, 紧集 $K$ 中的序列 $\left\{x_n\right\}$ 有子列 $x_{n_k}\to{}x\in{}K$. 由 $f$ 连续, $f\left(x_{n_k}\right)\to{}f\left(x\right)$. 由 (2) 知 $f(x_{n_k})=x_{n_k}$, 于是 $\left|x-f\left(x\right)\right|=\lim_{k\to\infty}\left|x_{n_k}-f\left(x_{n_k}\right)\right|=0$, 即 $f\left(x\right)=x$. $\blacksquare$
+(3) 由**定理 4.3 (度量空间中紧与序列紧)**, 紧集 $K$ 中的序列 $\left\{x_n\right\}$ 有子列 $x_{n_k}\to{}x\in{}K$. 由 $f$ 连续, $f\left(x_{n_k}\right)\to{}f\left(x\right)$. 由 (2) 知 $f\left(x_{n_k}\right)=x_{n_k}$, 于是 $\left|x-f\left(x\right)\right|=\lim_{k\to\infty}\left|x_{n_k}-f\left(x_{n_k}\right)\right|=0$, 即 $f\left(x\right)=x$. $\blacksquare$

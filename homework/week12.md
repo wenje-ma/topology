@@ -24,9 +24,9 @@
 > 
 > 赋范线性空间之间的线性映射连续当且仅当它在 $0$ 连续, 当且仅当存在 $C$ 使 $\left|f\left(x\right)\right|\le{}C\left|x\right|$. (讲义第 5 讲, p17)
 
-## 12.1 (巴拿赫空间上逐点有限次归零的线性映射)
+## 12.1 (Banach 空间上逐点有限次归零的线性映射)
 
-称完备的赋范线性空间为巴拿赫空间. 考虑巴拿赫空间 $X$ 与连续线性映射 $f:X\to{}X$. 假设对每个 $x\in{}X$ 存在 $n\in\mathbb{N}$ 使 $f^n\left(x\right)=0$, 其中 $f^n$ 是 $n$ 次复合.
+称完备的赋范线性空间为 Banach 空间. 考虑 Banach 空间 $X$ 与连续线性映射 $f:X\to{}X$. 假设对每个 $x\in{}X$ 存在 $n\in\mathbb{N}$ 使 $f^n\left(x\right)=0$, 其中 $f^n$ 是 $n$ 次复合.
 
 (1) 考虑 $F_n=\left\{x\in{}X:f^n\left(x\right)=0\right\}$. 证明对每个 $n\in\mathbb{N}$, $F_n$ 都是 $X$ 的闭子集;
 
@@ -46,7 +46,7 @@
 
 $\blacksquare$
 
-(2) 由假设 $X=\bigcup_nF_n$, 且 $F_1\subset{}F_2\subset\cdots$. 由**定义 5.1 (拓扑向量空间)** 巴拿赫空间完备, 故由**推论 4.11 (递增闭集的覆盖)** 某个 $F_N$ 有内点.
+(2) 由假设 $X=\bigcup_nF_n$, 且 $F_1\subset{}F_2\subset\cdots$. 由**定义 5.1 (拓扑向量空间)** Banach 空间完备, 故由**推论 4.11 (递增闭集的覆盖)** 某个 $F_N$ 有内点.
 
 $\blacksquare$
 
@@ -66,6 +66,6 @@ $\blacksquare$
 
 (5) 在 $\mathbb{R}\left[X\right]$ 上取 $D\left(P\right)=P'$. 每个 $P$ 有 $\deg{}P'=\deg{}P-1$, 故 $m>\deg{}P$ 时 $D^m\left(P\right)=0$: 逐点最终归零成立. 但 $D$ 不幂零: 对任意 $m$ 有 $D^m\left(X^{m}\right)=m!\neq0$.
 
-与 (1)-(4) 的结论对照, 差别在于 $\mathbb{R}\left[X\right]$ 不是巴拿赫空间. 此时 $F_n=\ker\left(D^n\right)$ 是次数小于 $n$ 的多项式之集, 都是 $D$-不变的真闭子空间且没有内点 (含 $P$ 的任一球含更高次的多项式), 于是 $\mathbb{R}\left[X\right]=\bigcup_nF_n$ 而没有任何 $F_n$ 有内点, 由**推论 4.11 (递增闭集的覆盖)** 可见该空间不能完备: 逐点到幂零的跳跃依赖贝尔纲, 其代价正是完备性.
+与 (1)-(4) 的结论对照, 差别在于 $\mathbb{R}\left[X\right]$ 不是 Banach 空间. 此时 $F_n=\ker\left(D^n\right)$ 是次数小于 $n$ 的多项式之集, 都是 $D$-不变的真闭子空间且没有内点 (含 $P$ 的任一球含更高次的多项式), 于是 $\mathbb{R}\left[X\right]=\bigcup_nF_n$ 而没有任何 $F_n$ 有内点, 由**推论 4.11 (递增闭集的覆盖)** 可见该空间不能完备: 逐点到幂零的跳跃依赖 Baire 纲, 其代价正是完备性.
 
 $\blacksquare$

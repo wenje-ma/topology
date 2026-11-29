@@ -44,13 +44,13 @@
 > 
 > 在度量空间中, $x$ 是 $A$ 的极限点当且仅当有 $\left\{x_n\right\}\subset{}A-\left\{x\right\}$ 使 $x_n\to{}x$; $A$ 闭当且仅当其中收敛序列的极限仍在 $A$ 中. (讲义第 4 讲, p2)
 
-> **定义 4.4 (柯西列)**
+> **定义 4.4 (Cauchy 列)**
 > 
-> 度量空间中的序列 $\left\{x_i\right\}$ 称为柯西列, 若 $\lim_{i,j\to\infty}d\left(x_i,x_j\right)=0$. (讲义第 4 讲, p6)
+> 度量空间中的序列 $\left\{x_i\right\}$ 称为 Cauchy 列, 若 $\lim_{i,j\to\infty}d\left(x_i,x_j\right)=0$. (讲义第 4 讲, p6)
 
 > **定义 4.5 (完备度量空间)**
 > 
-> 每个柯西列都收敛 (极限属于该空间) 的度量空间称为完备的. (讲义第 4 讲, p6)
+> 每个 Cauchy 列都收敛 (极限属于该空间) 的度量空间称为完备的. (讲义第 4 讲, p6)
 
 > **定理 4.6 (完备空间的闭子集完备)**
 > 
@@ -60,7 +60,7 @@
 > 
 > $\mathbb{R}^n$ 在通常度量下完备. (讲义第 4 讲, p9)
 
-> **定理 4.10 (贝尔纲定理)**
+> **定理 4.10 (Baire 纲定理)**
 > 
 > 若 $X$ 完备, 则可数个稠密开集之交仍稠密, 特别地非空. (讲义第 4 讲, p31)
 
@@ -68,13 +68,13 @@
 > 
 > 若 $X$ 完备且 $X=\bigcup_iF_i$, 其中 $F_1\subset{}F_2\subset\cdots$ 是递增闭集, 则某个 $F_i$ 有内点. (讲义第 4 讲, p31)
 
-## 9.1 (贝尔纲定理: 无界开集与无穷远处的刻度)
+## 9.1 (Baire 纲定理: 无界开集与无穷远处的刻度)
 
 设 $f:\mathbb{R}_{\ge0}\to\mathbb{R}$ 连续, 且对任意 $x>0$, 数列 $\left\{f\left(nx\right)\right\}_{n\ge1}$ 收敛到 $0$.
 
 (1) 设 $\Omega\subset\left(0,\infty\right)$ 是一个非平凡开集且无界. 考虑集合 $\Omega_n=\left\{x\in\mathbb{R}:\exists{}p\ge{}n,px\in\Omega\right\}$. 证明对任意 $n\ge1$, $\Omega_n$ 在 $\mathbb{R}$ 中是稠密开集;
 
-(2) 利用贝尔纲定理, 证明 $\exists{}x_0,\forall{}N\in\mathbb{N},\exists{}n\ge{}N,nx_0\in\Omega$;
+(2) 利用 Baire 纲定理, 证明 $\exists{}x_0,\forall{}N\in\mathbb{N},\exists{}n\ge{}N,nx_0\in\Omega$;
 
 (3) 证明 $\lim_{x\to\infty}f\left(x\right)=0$.
 
@@ -100,7 +100,7 @@ $$
 
 $\blacksquare$
 
-(2) 由第 (1) 小题每个 $\Omega_n\cap\left[1,\infty\right)$ 是 $\left[1,\infty\right)$ 中的稠密开集. 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 与**定理 4.6 (完备空间的闭子集完备)**, $\left[1,\infty\right)$ 完备; 由**定理 4.10 (贝尔纲定理)**,
+(2) 由第 (1) 小题每个 $\Omega_n\cap\left[1,\infty\right)$ 是 $\left[1,\infty\right)$ 中的稠密开集. 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 与**定理 4.6 (完备空间的闭子集完备)**, $\left[1,\infty\right)$ 完备; 由**定理 4.10 (Baire 纲定理)**,
 
 $$
 \bigcap_{n\ge1}\left(\Omega_n\cap\left[1,\infty\right)\right)
@@ -115,11 +115,11 @@ $\blacksquare$
 $\blacksquare$
 
 
-## 9.2 (贝尔纲版本, 球面与双曲面的连通性, 开子空间的完备化)
+## 9.2 (Baire 纲版本, 球面与双曲面的连通性, 开子空间的完备化)
 
 本大题各小题相互独立.
 
-(1) 写出贝尔纲定理的一个版本;
+(1) 写出 Baire 纲定理的一个版本;
 
 (2) 证明空间 $S^2=\left\{\left(x,y,z\right)\in\mathbb{R}^3:x^2+y^2+z^2=1\right\}$ 是连通的; 证明空间 $H^2=\left\{\left(x,y,z\right)\in\mathbb{R}^3:x^2+y^2-z^2=-1\right\}$ 不是连通的;
 
@@ -131,7 +131,7 @@ $\blacksquare$
 
 ### 解答 9.2
 
-(1) 由**定理 4.10 (贝尔纲定理)**: 若 $X$ 是完备度量空间, $\left\{U_i\right\}_{i\ge1}$ 是一列稠密开集, 则 $\bigcap_iU_i$ 稠密. 等价地, 由**推论 4.11 (递增闭集的覆盖)**, 若 $X$ 完备且 $X$ 是一列递增闭集之并, 则其中某个闭集有内点.
+(1) 由**定理 4.10 (Baire 纲定理)**: 若 $X$ 是完备度量空间, $\left\{U_i\right\}_{i\ge1}$ 是一列稠密开集, 则 $\bigcap_iU_i$ 稠密. 等价地, 由**推论 4.11 (递增闭集的覆盖)**, 若 $X$ 完备且 $X$ 是一列递增闭集之并, 则其中某个闭集有内点.
 
 $\blacksquare$
 
@@ -147,9 +147,9 @@ $$
 
 $\blacksquare$
 
-(3) 闭的情形即**定理 4.6 (完备空间的闭子集完备)**: $F$ 中的柯西列是 $X$ 中的柯西列, 其极限在 $X$ 中存在, 又 $F$ 闭, 由**命题 4.1 (度量空间的序列刻画)** 极限属于 $F$.
+(3) 闭的情形即**定理 4.6 (完备空间的闭子集完备)**: $F$ 中的 Cauchy 列是 $X$ 中的 Cauchy 列, 其极限在 $X$ 中存在, 又 $F$ 闭, 由**命题 4.1 (度量空间的序列刻画)** 极限属于 $F$.
 
-开的情形: 取 $X=\mathbb{R}$, $O=\left(0,1\right)$. 序列 $x_n=\frac{1}{n}$ 在 $\left(0,1\right)$ 中柯西 (**定义 4.4 (柯西列)**); 若它在 $\left(0,1\right)$ 的子空间度量下收敛到 $x$, 则它作为 $\mathbb{R}$ 中的序列也收敛到 $x$, 而 $\frac{1}{n}\to0$ 于 $\mathbb{R}$ 且极限唯一, 故 $x=0\notin{}O$, 矛盾. 由**定义 4.5 (完备度量空间)** $\left(O,d\right)$ 不完备.
+开的情形: 取 $X=\mathbb{R}$, $O=\left(0,1\right)$. 序列 $x_n=\frac{1}{n}$ 在 $\left(0,1\right)$ 中 Cauchy (**定义 4.4 (Cauchy 列)**); 若它在 $\left(0,1\right)$ 的子空间度量下收敛到 $x$, 则它作为 $\mathbb{R}$ 中的序列也收敛到 $x$, 而 $\frac{1}{n}\to0$ 于 $\mathbb{R}$ 且极限唯一, 故 $x=0\notin{}O$, 矛盾. 由**定义 4.5 (完备度量空间)** $\left(O,d\right)$ 不完备.
 
 $\blacksquare$
 
@@ -161,7 +161,7 @@ $$
 
 $g$ 满足 $\left|g\left(x\right)-g\left(y\right)\right|\le{}d\left(x,y\right)$, 故连续; 又 $x\in{}O$ 而 $X-O$ 闭, 故 $g\left(x\right)>0$ (否则 $x$ 是 $X-O$ 中序列的极限, 由**命题 4.1 (度量空间的序列刻画)** 属于 $X-O$). 于是 $\phi$ 是 $O$ 上连续正函数, $d'$ 正定, 对称, 三角不等式由 $d$ 与实数的同名不等式给出, 故 $d'$ 是 $O$ 上的度量, 且 $d\le{}d'$.
 
-先设 $\left\{x_n\right\}$ 在 $d'$ 下柯西. 由 $d\le{}d'$ 它在 $d$ 下柯西, 由 $X$ 完备 (**定义 4.5 (完备度量空间)**) 存在 $x\in{}X$ 使 $d\left(x_n,x\right)\to0$; 又 $\left|\phi\left(x_n\right)-\phi\left(x_m\right)\right|\le{}d'\left(x_n,x_m\right)$, 故 $\left\{\phi\left(x_n\right)\right\}$ 是 $\mathbb{R}$ 中的柯西列, 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 它收敛, 从而有界.
+先设 $\left\{x_n\right\}$ 在 $d'$ 下 Cauchy. 由 $d\le{}d'$ 它在 $d$ 下 Cauchy, 由 $X$ 完备 (**定义 4.5 (完备度量空间)**) 存在 $x\in{}X$ 使 $d\left(x_n,x\right)\to0$; 又 $\left|\phi\left(x_n\right)-\phi\left(x_m\right)\right|\le{}d'\left(x_n,x_m\right)$, 故 $\left\{\phi\left(x_n\right)\right\}$ 是 $\mathbb{R}$ 中的 Cauchy 列, 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 它收敛, 从而有界.
 
 若 $x\notin{}O$, 即 $x\in{}X-O$, 则 $g\left(x_n\right)\le{}d\left(x_n,x\right)\to0$, 于是 $\phi\left(x_n\right)=\frac{1}{g\left(x_n\right)}\to+\infty$, 与 $\left\{\phi\left(x_n\right)\right\}$ 有界矛盾. 故 $x\in{}O$. 由 $\phi$ 在 $x$ 连续, $\phi\left(x_n\right)\to\phi\left(x\right)$, 于是
 

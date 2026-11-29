@@ -18,13 +18,7 @@
 
 ## 1.1 (富斯滕贝格拓扑: 基, 既开又闭集与素数无穷)
 
-考虑整数组成的空间 $\mathbb{Z}$. 在这个空间上定义一个拓扑, 称为富斯滕贝格拓扑. 这个拓扑的一组基是所有非平凡的双边无穷长等差数列
-
-$$
-S\left(a,b\right)=a\mathbb{Z}+b=\left\{an+b:n\in\mathbb{Z}\right\},
-$$
-
-其中要求 $a\neq0$.
+考虑整数组成的空间 $\mathbb{Z}$. 在这个空间上定义一个拓扑, 称为富斯滕贝格拓扑. 这个拓扑的一组基是所有非平凡的双边无穷长等差数列 $S\left(a,b\right)=a\mathbb{Z}+b=\left\{an+b:n\in\mathbb{Z}\right\}$, 其中要求 $a\neq0$.
 
 (0) 证明上面给出的集合 $S\left(a,b\right)$ 的确能构成某个拓扑的基. 证明 $\mathbb{Z}$ 的子集是开集当且仅当该子集是空集, $\mathbb{Z}$, 或者是一些上述集合 $S\left(a,b\right)$ 的并;
 
