@@ -60,7 +60,7 @@
 
 ### 解答 2.1
 
-(1) $I\times{}I$ 上最自然的拓扑即乘积拓扑. 由**定义 2.3 (凸集)**, 设 $\left(x_1,y_1\right),\left(x_2,y_2\right)\in{}A$, $t\in\left[0,1\right]$. 则 $\left(1-t\right)x_1+tx_2<\left(1-t\right)y_1+ty_2$, 故 $(\left(1-t\right)x_1+tx_2,\left(1-t\right)y_1+ty_2)\in{}A$, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通. $\blacksquare$
+(1) $I\times{}I$ 上最自然的拓扑即乘积拓扑. 由**定义 2.3 (凸集)**, 设 $\left(x_1,y_1\right),\left(x_2,y_2\right)\in{}A$, $t\in\left[0,1\right]$. 则 $\left(1-t\right)x_1+tx_2<\left(1-t\right)y_1+ty_2$, 故 $\left(\left(1-t\right)x_1+tx_2,\left(1-t\right)y_1+ty_2\right)\in{}A$, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通. $\blacksquare$
 
 (2) $f$ 可微故 $F\left(x,y\right)=\frac{f\left(x\right)-f\left(y\right)}{x-y}$ 连续. 由 (2) 知 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F\left(A\right)$ 连通. $\blacksquare$
 

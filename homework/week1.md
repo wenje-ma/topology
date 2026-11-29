@@ -34,7 +34,7 @@ $$
 
 (3) 证明 $\mathbb{Z}$ 的非空有限子集不可能是开集;
 
-(4) 证明如果 $P$ 是所有 $\mathbb{Z}$ 中质数组成的集合, 那么 $\mathbb{Z}\setminus\{\pm1\}=\bigcup_{p\in{}P}S\left(p,0\right)$;
+(4) 证明如果 $P$ 是所有 $\mathbb{Z}$ 中质数组成的集合, 那么 $\mathbb{Z}\setminus\left\{\pm1\right\}=\bigcup_{p\in{}P}S\left(p,0\right)$;
 
 (5) 证明 $\mathbb{Z}$ 中的质数有无穷多个.
 
@@ -46,10 +46,10 @@ $$
 
 (1) ($\Rightarrow$) 已知 $U$ 开, $x\in{}U$. 由**定理 1.7 (基判据)**, 存在基元素 $S\left(a,b\right)$ 使 $x\in{}S\left(a,b\right)\subset{}U$, 进而有 $S\left(a,x\right)\subset{}U$. $\blacksquare$ ($\Leftarrow$) 已知任意的 $x\in{}U$, 都存在 $a\ne0$ 使得 $S\left(a,x\right)\subset{}U$. 对每个 $x\in{}U$ 取 $a_x$ 使 $S\left(a_x,x\right)\subset{}U$. 由于 $U=\bigcup_{x\in{}U}x$, 则 $U=\bigcup_{x\in{}U}S\left(a_x,x\right)$. 由**定义 1.6 (拓扑基)** $U$ 开. $\blacksquare$
 
-(2) 由**定义 1.6 (拓扑基)**, $S\left(a,b\right)$ 开. $\blacksquare$ 由于 $\mathbb{Z}=\bigcup_{b=0}^{a-1}S(a,b)$, 则 $\mathbb{Z}$ 去掉一个 $S(a,b)$ 后, 剩余的仍然是 $S$ 的并, 故仍开. 由**定义 1.3 (闭集)**, $S\left(a,b\right)$ 闭, 故既开又闭. $\blacksquare$
+(2) 由**定义 1.6 (拓扑基)**, $S\left(a,b\right)$ 开. $\blacksquare$ 由于 $\mathbb{Z}=\bigcup_{b=0}^{a-1}S\left(a,b\right)$, 则 $\mathbb{Z}$ 去掉一个 $S\left(a,b\right)$ 后, 剩余的仍然是 $S$ 的并, 故仍开. 由**定义 1.3 (闭集)**, $S\left(a,b\right)$ 闭, 故既开又闭. $\blacksquare$
 
 (3) 由 (1), $U$ 是开集当且仅当对任意 $U$ 中的元素 $x$, 都存在 $a\neq0$ 使得 $S\left(a,x\right)\subset{}U$, $S$ 是无限集故 $U$ 必是无限集. 故非空有限开集有限, 不可能是开集. $\blacksquare$
 
-(4) 由于任意的 $\mathbb{Z}\setminus\{\pm1\}$ 都有质因数分解, 因此 $\mathbb{Z}\setminus\{\pm1\}=\bigcup_{p\in{}P}S\left(p,0\right)$. $\blacksquare$
+(4) 由于任意的 $\mathbb{Z}\setminus\left\{\pm1\right\}$ 都有质因数分解, 因此 $\mathbb{Z}\setminus\left\{\pm1\right\}=\bigcup_{p\in{}P}S\left(p,0\right)$. $\blacksquare$
 
-(5) 由 (2) 知 $S(p,0)$ 既开又闭. 反设 $P$ 只有有限个, 则 $\bigcap_{p\in{}P}S(p,0)$ 既开又闭. 由 (4) 知 $\bigcap_{p\in{}P}S(p,0)=\mathbb{Z}\setminus\{\pm1\}$, 则 $\mathbb{Z}\setminus\{\pm1\}$ 既开又闭, $\{\pm1\}$ 既开又闭, 而由 (3), 开集不可能有限, 故 $\{\pm1\}$ 不开, 矛盾. $\blacksquare$
+(5) 由 (2) 知 $S\left(p,0\right)$ 既开又闭. 反设 $P$ 只有有限个, 则 $\bigcap_{p\in{}P}S\left(p,0\right)$ 既开又闭. 由 (4) 知 $\bigcap_{p\in{}P}S\left(p,0\right)=\mathbb{Z}\setminus\left\{\pm1\right\}$, 则 $\mathbb{Z}\setminus\left\{\pm1\right\}$ 既开又闭, $\left\{\pm1\right\}$ 既开又闭, 而由 (3), 开集不可能有限, 故 $\left\{\pm1\right\}$ 不开, 矛盾. $\blacksquare$

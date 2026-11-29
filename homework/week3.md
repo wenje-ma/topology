@@ -44,33 +44,21 @@
 
 (2) 证明对于任意的整数 $n\ge2$, 存在 $x\in\left[0,1-\frac{1}{n}\right]$ 使得 $f\left(x\right)=f\left(x+\frac{1}{n}\right)$;
 
-(3) 证明存在一个连续函数 $f:\left[0,1\right]\to\mathbb{R}$ 使得对于任意的 $x\in\left[0,\frac{3}{5}\right]$ 都有 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$.
+(3) 证明对于任意的 $x\in\left[0,\frac{3}{5}\right]$ 都有 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$.
 
 2024 年卷 B 题一.
 
 ### 解答 3.1
 
-(1) 令 $g\left(x\right)=f\left(x\right)-f\left(x+\frac{1}{2}\right)$, 定义在 $\left[0,\frac{1}{2}\right]$ 上. 由**命题 1.14 (连续函数构成代数)** $g$ 连续, 且
+(1) 令 $g(x)=f(x+\frac12)-f(x)$, $x\in[0,\frac12]$, 由于 $f(0)=f(1)$, 则 $g(0)=f(\frac12)-f(0)$, $g(\frac12)=f(1)-f(\frac12)=f(0)-f(\frac12)=-g(0)$, 则 $g\left(0\right)+g\left(\frac{1}{2}\right)=0$. 若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 异号. 由介值定理知存在 $x$ 使 $g\left(x\right)=0$, 即 $f\left(x\right)=f\left(x+\frac{1}{2}\right)$. $\blacksquare$
 
-$$
-g\left(0\right)+g\left(\frac{1}{2}\right)=f\left(0\right)-f\left(1\right)=0.
-$$
 
-若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 异号. 区间 $\left[0,\frac{1}{2}\right]$ 是凸集, 由**命题 2.4 (凸集路径连通)** 与**定理 2.5 (路径连通蕴含连通)** 它连通, 故由**定理 2.2 (连续像连通)**, $g$ 的像连通, 由**命题 1.1 ($\mathbb{R}$ 中的连通集与紧集)** 是含 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 的区间, 从而含 $0$. 故存在 $x$ 使 $g\left(x\right)=0$, 即 $f\left(x\right)=f\left(x+\frac{1}{2}\right)$.
+区间 $\left[0,\frac{1}{2}\right]$ 是凸集, 由**命题 2.4 (凸集路径连通)** 与**定理 2.5 (路径连通蕴含连通)** 它连通, 故由**定理 2.2 (连续像连通)**, $g$ 的像连通, 由**命题 1.1 ($\mathbb{R}$ 中的连通集与紧集)** 是含 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 的区间, 从而含 $0$. 
 
-$\blacksquare$
 
-(2) 令 $g\left(x\right)=f\left(x\right)-f\left(x+\frac{1}{n}\right)$, 定义在 $\left[0,1-\frac{1}{n}\right]$ 上. 累加得
+(2) 令 $g\left(x\right)=f\left(x\right)-f\left(x+\frac{1}{n}\right)$, 定义在 $\left[0,1-\frac{1}{n}\right]$ 上. 累加得 $\sum_{j=0}^{n-1}g\left(\frac{j}{n}\right)=\sum_{j=0}^{n-1}\left(f\left(\frac{j}{n}\right)-f\left(\frac{j+1}{n}\right)\right)=f\left(0\right)-f\left(1\right)=0$. 若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则由介值定理知存在 $x$ 使 $g\left(x\right)=0$. $\blacksquare$
 
-$$
-\sum_{j=0}^{n-1}g\left(\frac{j}{n}\right)=\sum_{j=0}^{n-1}\left(f\left(\frac{j}{n}\right)-f\left(\frac{j+1}{n}\right)\right)=f\left(0\right)-f\left(1\right)=0.
-$$
-
-若 $g$ 无零点, 由同第 (1) 小题的理由, $g$ 的像是不含 $0$ 的连通集, 由**命题 1.1 ($\mathbb{R}$ 中的连通集与紧集)** 是不含 $0$ 的区间, 故 $g$ 恒正或恒负, 于是各 $g\left(\frac{j}{n}\right)$ 同号且非零, 其和不为 $0$, 矛盾. 故存在 $x$ 使 $g\left(x\right)=0$.
-
-$\blacksquare$
-
-(3) 取 $f$ 为以 $0,\frac{1}{5},\frac{2}{5},\frac{3}{5},\frac{4}{5},1$ 为节点的分段线性函数, 节点处的取值依次为
+(3) 因为任意个 $\frac25$ 相加都不为 $1$, 因此无法仿照 (2) 使用望远镜级数, 进而结论失效. 具体地, 取 $f$ 为以 $0,\frac{1}{5},\frac{2}{5},\frac{3}{5},\frac{4}{5},1$ 为节点的分段线性函数, 节点处的取值依次为
 
 $$
 0,\quad{}2,\quad{}-1,\quad{}1,\quad{}-3,\quad{}0.
@@ -144,7 +132,7 @@ $$
 函数 $x\mapsto\left|x\right|$ 连续, 由**定理 3.7 (紧集上的极值)** 它在 $K$ 上有上界 $M$, 且 $\left|a\right|\le{}M$, $\left|f\left(x_n\right)\right|\le{}M$, 故
 
 $$
-\left|x_n-f\left(x_n\right)\right|\le\frac{2M}{n}\longrightarrow0.
+\left|x_n-f\left(x_n\right)\right|\le\frac{2M}{n}\to0.
 $$
 
 由**定理 4.3 (度量空间中紧与序列紧)**, 紧集 $K$ 中的序列 $\left\{x_n\right\}$ 有子列 $x_{n_k}\to{}x\in{}K$. 由 $f$ 连续, $f\left(x_{n_k}\right)\to{}f\left(x\right)$, 于是
