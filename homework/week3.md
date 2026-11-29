@@ -44,45 +44,17 @@
 
 (2) 证明对于任意的整数 $n\ge2$, 存在 $x\in\left[0,1-\frac{1}{n}\right]$ 使得 $f\left(x\right)=f\left(x+\frac{1}{n}\right)$;
 
-(3) 证明对于任意的 $x\in\left[0,\frac{3}{5}\right]$ 都有 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$.
+(3) 证明存在一个连续函数 $f:\left[0,1\right]\to\mathbb{R}$, 使得对于任意的 $x\in\left[0,\frac{3}{5}\right]$ 都有 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$.
 
 2024 年卷 B 题一.
 
 ### 解答 3.1
 
-(1) 令 $g(x)=f(x+\frac12)-f(x)$, $x\in[0,\frac12]$, 由于 $f(0)=f(1)$, 则 $g(0)=f(\frac12)-f(0)$, $g(\frac12)=f(1)-f(\frac12)=f(0)-f(\frac12)=-g(0)$, 则 $g\left(0\right)+g\left(\frac{1}{2}\right)=0$. 若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 异号. 由介值定理知存在 $x$ 使 $g\left(x\right)=0$, 即 $f\left(x\right)=f\left(x+\frac{1}{2}\right)$. $\blacksquare$
-
-
-区间 $\left[0,\frac{1}{2}\right]$ 是凸集, 由**命题 2.4 (凸集路径连通)** 与**定理 2.5 (路径连通蕴含连通)** 它连通, 故由**定理 2.2 (连续像连通)**, $g$ 的像连通, 由**命题 1.1 ($\mathbb{R}$ 中的连通集与紧集)** 是含 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 的区间, 从而含 $0$. 
-
+(1) 令 $g\left(x\right)=f\left(x\right)-f\left(x+\frac12\right)$, $x\in[0,\frac12]$, 由于 $f\left(0\right)=f\left(1\right)$, 则 $g\left(0\right)=f\left(0\right)-f\left(\frac12\right)$, $g\left(\frac12\right)=f\left(\frac12\right)-f\left(1\right)=f\left(\frac12\right)-f\left(0\right)=-g\left(0\right)$, 则 $g\left(0\right)+g\left(\frac{1}{2}\right)=0$. 若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 异号. 由介值定理知存在 $x$ 使 $g\left(x\right)=0$, 即 $f\left(x\right)=f\left(x+\frac{1}{2}\right)$. $\blacksquare$
 
 (2) 令 $g\left(x\right)=f\left(x\right)-f\left(x+\frac{1}{n}\right)$, 定义在 $\left[0,1-\frac{1}{n}\right]$ 上. 累加得 $\sum_{j=0}^{n-1}g\left(\frac{j}{n}\right)=\sum_{j=0}^{n-1}\left(f\left(\frac{j}{n}\right)-f\left(\frac{j+1}{n}\right)\right)=f\left(0\right)-f\left(1\right)=0$. 若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则由介值定理知存在 $x$ 使 $g\left(x\right)=0$. $\blacksquare$
 
-(3) 因为任意个 $\frac25$ 相加都不为 $1$, 因此无法仿照 (2) 使用望远镜级数, 进而结论失效. 具体地, 取 $f$ 为以 $0,\frac{1}{5},\frac{2}{5},\frac{3}{5},\frac{4}{5},1$ 为节点的分段线性函数, 节点处的取值依次为
-
-$$
-0,\quad{}2,\quad{}-1,\quad{}1,\quad{}-3,\quad{}0.
-$$
-
-它连续且 $f\left(0\right)=f\left(1\right)=0$. 在 $\left[0,\frac{3}{5}\right]$ 上 $x+\frac{2}{5}$ 落在 $\left[\frac{2}{5},1\right]$, 分段计算差:
-
-当 $x\in\left[0,\frac{1}{5}\right]$, 两段斜率为 $10$ 与 $10$, 故 $f\left(x\right)-f\left(x+\frac{2}{5}\right)=0-\left(-1\right)=1$;
-
-当 $x\in\left[\frac{1}{5},\frac{2}{5}\right]$, 两段斜率为 $-15$ 与 $-20$, 故
-
-$$
-f\left(x\right)-f\left(x+\frac{2}{5}\right)=1+5\left(x-\frac{1}{5}\right)\ge1;
-$$
-
-当 $x\in\left[\frac{2}{5},\frac{3}{5}\right]$, 两段斜率为 $10$ 与 $15$, 故
-
-$$
-f\left(x\right)-f\left(x+\frac{2}{5}\right)=2-5\left(x-\frac{2}{5}\right)\ge1.
-$$
-
-三段上差恒正, 故 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$ 对一切 $x\in\left[0,\frac{3}{5}\right]$ 成立.
-
-$\blacksquare$
+(3) 因为任意个 $\frac25$ 相加都不为 $1$, 因此无法仿照 (2) 使用望远镜级数, 进而结论失效. 具体地, 构造 $f\left(x\right)=x$ 为以 $0,\frac{1}{5},\frac{2}{5},\frac{3}{5},\frac{4}{5},1$ 为节点的分段线性函数, 节点处的取值依次为 $0,2,-1,1,-3,0$. 它连续且 $f\left(0\right)=f\left(1\right)=0$. 计算易得 $g\left(x\right)=f\left(x\right)-f\left(x+\frac25\right)$ 恒正, 故 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$ 对一切 $x\in\left[0,\frac{3}{5}\right]$ 成立. $\blacksquare$
 
 
 ## 3.2 (紧凸集上非扩张映射的不动点)
@@ -103,44 +75,8 @@ $$
 
 ### 解答 3.2
 
-(1) 令 $g\left(x\right)=\left|f\left(x\right)-x\right|$. 范数连续, $f$ 连续, 故 $g$ 连续 (**命题 1.14 (连续函数构成代数)** 与**定义 1.8 (连续映射)**). 由**定理 3.7 (紧集上的极值)** 用于 $-g$, $g$ 在紧集 $K$ 上取到最小值 $m$ 于某 $x_0\in{}K$. 若 $m>0$, 则
+(1) 令 $g\left(x\right)=\left|f\left(x\right)-x\right|$, $f$ 连续, 故 $g$ 连续. 由**定理 3.7 (紧集上的极值)**, $g$ 在紧集 $K$ 上取到最小值 $m$ 于某 $x_0\in{}K$. 若 $m>0$, 则 $g\left(f\left(x_0\right)\right)=\left|f\left(f\left(x_0\right)\right)-f\left(x_0\right)\right|<\left|f\left(x_0\right)-x_0\right|=m$, 与 $m$ 的最小性矛盾. 故 $m=0$, 即 $f\left(x_0\right)=x_0$. $\blacksquare$
 
-$$
-g\left(f\left(x_0\right)\right)=\left|f\left(f\left(x_0\right)\right)-f\left(x_0\right)\right|<\left|f\left(x_0\right)-x_0\right|=m,
-$$
+(2) 由**定义 2.3 (凸集)**, $K$ 凸, 而 $f_n\left(x\right)$ 是 $a$ 与 $f\left(x\right)$ 的凸组合, 故 $f_n\left(x\right)\in{}K$. 又 $\left|f_n\left(x\right)-f_n\left(y\right)\right|=\left(1-\frac{1}{n}\right)\left|f\left(x\right)-f\left(y\right)\right|\le\left(1-\frac{1}{n}\right)\left|x-y\right|<\left|x-y\right|$ 对 $x\neq{}y$ 成立, 由 (1) 得 $f_n$ 有不动点 $x_n\in{}K$. $\blacksquare$
 
-与 $m$ 的最小性矛盾. 故 $m=0$, 即 $f\left(x_0\right)=x_0$.
-
-$\blacksquare$
-
-(2) 由**定义 2.3 (凸集)**, $K$ 凸, 而 $f_n\left(x\right)$ 是 $a$ 与 $f\left(x\right)$ 的凸组合 (系数 $\frac{1}{n}$ 与 $1-\frac{1}{n}$ 非负且和为 $1$), 故 $f_n\left(x\right)\in{}K$. 又
-
-$$
-\left|f_n\left(x\right)-f_n\left(y\right)\right|=\left(1-\frac{1}{n}\right)\left|f\left(x\right)-f\left(y\right)\right|\le\left(1-\frac{1}{n}\right)\left|x-y\right|<\left|x-y\right|
-$$
-
-对 $x\neq{}y$ 成立, 故 $f_n$ 是 $K$ 到自身的严格压缩映射. 由第 (1) 小题, $f_n$ 有不动点 $x_n\in{}K$.
-
-$\blacksquare$
-
-(3) 由 $x_n=f_n\left(x_n\right)$ 得 $x_n=\frac{1}{n}a+\left(1-\frac{1}{n}\right)f\left(x_n\right)$, 即
-
-$$
-x_n-f\left(x_n\right)=\frac{1}{n}\left(a-f\left(x_n\right)\right).
-$$
-
-函数 $x\mapsto\left|x\right|$ 连续, 由**定理 3.7 (紧集上的极值)** 它在 $K$ 上有上界 $M$, 且 $\left|a\right|\le{}M$, $\left|f\left(x_n\right)\right|\le{}M$, 故
-
-$$
-\left|x_n-f\left(x_n\right)\right|\le\frac{2M}{n}\to0.
-$$
-
-由**定理 4.3 (度量空间中紧与序列紧)**, 紧集 $K$ 中的序列 $\left\{x_n\right\}$ 有子列 $x_{n_k}\to{}x\in{}K$. 由 $f$ 连续, $f\left(x_{n_k}\right)\to{}f\left(x\right)$, 于是
-
-$$
-\left|x-f\left(x\right)\right|=\lim_{k\to\infty}\left|x_{n_k}-f\left(x_{n_k}\right)\right|=0,
-$$
-
-即 $f\left(x\right)=x$.
-
-$\blacksquare$
+(3) 由**定理 4.3 (度量空间中紧与序列紧)**, 紧集 $K$ 中的序列 $\left\{x_n\right\}$ 有子列 $x_{n_k}\to{}x\in{}K$. 由 $f$ 连续, $f\left(x_{n_k}\right)\to{}f\left(x\right)$. 由 (2) 知 $f(x_{n_k})=x_{n_k}$, 于是 $\left|x-f\left(x\right)\right|=\lim_{k\to\infty}\left|x_{n_k}-f\left(x_{n_k}\right)\right|=0$, 即 $f\left(x\right)=x$. $\blacksquare$
