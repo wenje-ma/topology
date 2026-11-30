@@ -22,44 +22,8 @@
 
 ### 解答 11.1
 
-(1) 记部分和 $S_n=\sum_{k=0}^{n}u_k$. 设 $\sum_k\left|u_k\right|$ 收敛, 则对任意 $\varepsilon>0$ 存在 $N$ 使 $m>n\ge{}N$ 时 $\sum_{k=n+1}^{m}\left|u_k\right|<\varepsilon$. 由三角不等式,
+(1) 记部分和 $S_n=\sum_{k=0}^{n}u_k$. 由于已知 $\sum_k\left|u_k\right|$ 收敛, 则对任意 $\varepsilon>0$ 存在 $N$ 使 $m>n\ge{}N$ 时 $\sum_{k=n+1}^{m}\left|u_k\right|<\varepsilon$. 由三角不等式, $\left|S_m-S_n\right|=\left|\sum_{k=n+1}^{m}u_k\right|\le\sum_{k=n+1}^{m}\left|u_k\right|<\varepsilon$, 故 $\left\{S_n\right\}$ 是**定义 4.4 (Cauchy 列)**, 由 $E$ 是 (**定义 4.5 (完备度量空间)**) 它收敛, 即级数收敛. $\blacksquare$
 
-$$
-\left|S_m-S_n\right|=\left|\sum_{k=n+1}^{m}u_k\right|\le\sum_{k=n+1}^{m}\left|u_k\right|<\varepsilon,
-$$
+(2) 由于 $\left\{S_n\right\}$ 是**定义 4.4 (Cauchy 列)**, 则存在一个 $N_k$ 为使得 $n,m\ge{}N_k$ 时 $\left|S_n-S_m\right|<2^{-k}$ 的整数. 令 $\phi\left(1\right)=N_1$, 并归纳地令 $\phi\left(k+1\right)=\max\left\{\phi\left(k\right)+1,N_{k+1}\right\}$, 则 $\phi$ 严格递增且 $\phi\left(k\right)\ge{}N_k$ 对一切 $k$ 成立. 于是对 $n\ge\phi\left(k\right)$, 下标 $n$ 与 $\phi\left(k\right)$ 都不小于 $N_k$, 故 $\left|S_n-S_{\phi\left(k\right)}\right|<2^{-k}$. $\blacksquare$
 
-故 $\left\{S_n\right\}$ 是 Cauchy 列 (**定义 4.4 (Cauchy 列)**), 由 $E$ 完备 (**定义 4.5 (完备度量空间)**) 它收敛, 即级数收敛.
-
-$\blacksquare$
-
-(2) 记 $N_k$ 为使得 $n,m\ge{}N_k$ 时 $\left|S_n-S_m\right|<2^{-\left(k+1\right)}$ 的整数, 它存在因 $\left\{S_n\right\}$ Cauchy (**定义 4.4 (Cauchy 列)**). 令 $\phi\left(1\right)=N_1$, 并归纳地令
-
-$$
-\phi\left(k+1\right)=\max\left\{\phi\left(k\right)+1,N_{k+1}\right\},
-$$
-
-则 $\phi$ 严格递增且 $\phi\left(k\right)\ge{}N_k$ 对一切 $k$ 成立. 于是对 $n\ge\phi\left(k\right)$, 下标 $n$ 与 $\phi\left(k\right)$ 都不小于 $N_k$, 故
-
-$$
-\left|S_n-S_{\phi\left(k\right)}\right|<2^{-\left(k+1\right)}<2^{-k}.
-$$
-
-$\blacksquare$
-
-(3) 由第 (2) 小题 $\left|u_k\right|=\left|S_{\phi\left(k+1\right)}-S_{\phi\left(k\right)}\right|<2^{-k}$, 故 $\sum_k\left|u_k\right|\le\sum_k2^{-k}<+\infty$, 即 $\sum_ku_k$ 绝对收敛. 由假设 $\sum_ku_k$ 收敛, 其部分和
-
-$$
-\sum_{k=1}^{m}u_k=S_{\phi\left(m+1\right)}-S_{\phi\left(1\right)}
-$$
-
-收敛, 故子列 $S_{\phi\left(m\right)}$ 收敛到某 $S\in{}E$.
-
-设 $\varepsilon>0$, 取 $K$ 使 $2^{-K}<\frac{\varepsilon}{2}$ 且 $m\ge{}K$ 时 $\left|S_{\phi\left(m\right)}-S\right|<\frac{\varepsilon}{2}$. 对 $n\ge\phi\left(K\right)$,
-
-$$
-\left|S_n-S\right|\le\left|S_n-S_{\phi\left(K\right)}\right|+\left|S_{\phi\left(K\right)}-S\right|<2^{-K}+\frac{\varepsilon}{2}<\varepsilon,
-$$
-
-故 $S_n\to{}S$. 于是 $E$ 中每个 Cauchy 列收敛, 由**定义 4.5 (完备度量空间)** $E$ 完备.
-
-$\blacksquare$
+(3) 由第 (2) 小题 $\left|u_k\right|=\left|S_{\phi\left(k+1\right)}-S_{\phi\left(k\right)}\right|<2^{-k}$, 故 $\sum_k\left|u_k\right|\le\sum_k2^{-k}<+\infty$, 即 $\sum_ku_k$ 绝对收敛, 则 $\sum_ku_k$ 收敛, 其部分和 $\sum_{k=1}^{m}u_k=S_{\phi\left(m+1\right)}-S_{\phi\left(1\right)}$ 收敛到 $0$, 故子列 $S_{\phi\left(m\right)}$ 收敛到某 $S\in{}E$. $\blacksquare$ 而子列本就是原 Cauchy 列中的元素, 子列收敛故原 Cauchy 也收敛至 $S$. 由**定义 4.5 (完备度量空间)**, Cahychy 任意, 则 $E$ 完备. $\blacksquare$
