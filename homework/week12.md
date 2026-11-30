@@ -12,9 +12,9 @@
 > 
 > 连续映射的复合连续; 验证 $f:X\to{}Y$ 连续只需对 $Y$ 的基元素 $U$ 验证 $f^{-1}\left(U\right)$ 开. (讲义第 1 讲, p14)
 
-> **推论 4.11 (递增闭集的覆盖)**
+> **定理 4.10 (Baire 纲定理)**
 > 
-> 若 $X$ 完备且 $X=\bigcup_iF_i$, 其中 $F_1\subset{}F_2\subset\cdots$ 是递增闭集, 则某个 $F_i$ 有内点. (讲义第 4 讲, p31)
+> 若 $X$ 是完备度量空间, $\left\{U_i\right\}_{i\ge1}$ 是一列稠密开集, 则 $\bigcap_iU_i$ 稠密. 等价地, 若 $X$ 完备且 $X$ 是一列递增闭集之并, 则其中某个闭集有内点.  (讲义第 4 讲, p31)
 
 > **定义 5.1 (拓扑向量空间)**
 > 
@@ -42,30 +42,12 @@
 
 ### 解答 12.1
 
-(1) $F_n=\ker\left(f^n\right)$. 由**命题 1.9 (连续的复合与基上的判定)** 与**命题 5.2 (线性映射连续的条件)**, $f^n$ 是连续线性映射; 由**定义 1.3 (闭集)** 与**定义 1.8 (连续映射)**, 单点集 $\left\{0\right\}$ 闭, 故 $F_n=\left(f^n\right)^{-1}\left(\left\{0\right\}\right)$ 闭; 线性显然, 故 $F_n$ 是闭子空间.
+(1) $F_n=\ker\left(f^n\right)$. $f$ 连续故 $f^n$ 连续; 由**定义 1.3 (闭集)**, 单点集 $\left\{0\right\}$ 闭. 由**定义 1.8 (连续映射)**, $F_n=\left(f^n\right)^{-1}\left(\left\{0\right\}\right)$ 闭; 线性显然, 故 $F_n$ 是闭子空间. $\blacksquare$
 
-$\blacksquare$
+(2) 由假设 $X=\bigcup_nF_n$. 由**定义 5.1 (拓扑向量空间)** Banach 空间完备, 故由**定理 4.10 (Baire 纲定理)** 某个 $F_N$ 有内点. $\blacksquare$
 
-(2) 由假设 $X=\bigcup_nF_n$, 且 $F_1\subset{}F_2\subset\cdots$. 由**定义 5.1 (拓扑向量空间)** Banach 空间完备, 故由**推论 4.11 (递增闭集的覆盖)** 某个 $F_N$ 有内点.
+(3) 设闭子空间 $F_N$ 含球 $B\left(x_0,r\right)$. 对 $x\neq0$, 向量 $x_0+\frac{r}{2\left|x\right|}x\in{}B\left(x_0,r\right)\subset{}F_N$, 而 $x_0\in{}F_N$, 由线性得 $x\in{}F_N$. $x$ 任意故 $F_N=X$. $\blacksquare$
 
-$\blacksquare$
+(4) $F_N=X$ 即对一切 $x\in{}X$ 有 $f^N\left(x\right)=0$, 故 $f^N=0$, $f$ 幂零. $\blacksquare$
 
-(3) 设闭子空间 $F_N$ 含球 $B\left(x_0,r\right)$. 对 $x\neq0$, 向量
-
-$$
-x_0+\frac{r}{2\left|x\right|}x\in{}B\left(x_0,r\right)\subset{}F_N,
-$$
-
-而 $x_0\in{}F_N$, 由线性得 $\frac{r}{2\left|x\right|}x\in{}F_N$, 再由线性得 $x\in{}F_N$. 故 $F_N=X$.
-
-$\blacksquare$
-
-(4) $F_N=X$ 即对一切 $x\in{}X$ 有 $f^N\left(x\right)=0$, 故 $f^N=0$, $f$ 幂零.
-
-$\blacksquare$
-
-(5) 在 $\mathbb{R}\left[X\right]$ 上取 $D\left(P\right)=P'$. 每个 $P$ 有 $\deg{}P'=\deg{}P-1$, 故 $m>\deg{}P$ 时 $D^m\left(P\right)=0$: 逐点最终归零成立. 但 $D$ 不幂零: 对任意 $m$ 有 $D^m\left(X^{m}\right)=m!\neq0$.
-
-与 (1)-(4) 的结论对照, 差别在于 $\mathbb{R}\left[X\right]$ 不是 Banach 空间. 此时 $F_n=\ker\left(D^n\right)$ 是次数小于 $n$ 的多项式之集, 都是 $D$-不变的真闭子空间且没有内点 (含 $P$ 的任一球含更高次的多项式), 于是 $\mathbb{R}\left[X\right]=\bigcup_nF_n$ 而没有任何 $F_n$ 有内点, 由**推论 4.11 (递增闭集的覆盖)** 可见该空间不能完备: 逐点到幂零的跳跃依赖 Baire 纲, 其代价正是完备性.
-
-$\blacksquare$
+(5) 逐点最终归零成立, 但 $f$ 不幂零. 在 $\mathbb{R}\left[X\right]$ 上取 $D\left(P\right)=P'$. 每个 $P$ 有 $\deg{}P'=\deg{}P-1$, 故 $m>\deg{}P$ 时 $D^m\left(P\right)=0$; $\blacksquare$ 对任意 $m$ 有 $D^m\left(X^{m}\right)=m!\neq0$. $\blacksquare$ 与 (1)-(4) 的结论对照, 差别在于 $\mathbb{R}\left[X\right]$ 不是 Banach 空间. $\blacksquare$
