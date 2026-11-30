@@ -110,7 +110,7 @@ $$
 
 $\blacksquare$
 
-(3) 设 $\epsilon>0$, 令 $\Omega=\left\{x>0:\left|f\left(x\right)\right|>\epsilon\right\}$. 由 $f$ 连续与**定义 1.8 (连续映射)** 及**命题 1.14 (连续函数构成代数)**, $\Omega$ 是 $\left(0,\infty\right)$ 中的开集. 若 $\lim_{x\to\infty}f\left(x\right)\neq0$, 则存在 $\epsilon>0$ 与 $x_k\to\infty$ 使 $\left|f\left(x_k\right)\right|>\epsilon$, 即 $\Omega$ 无界, 于是第 (2) 小题给出 $x_0>0$ 与一列 $n_j\to\infty$ 使 $n_jx_0\in\Omega$, 即 $\left|f\left(n_jx_0\right)\right|>\epsilon$ 对无穷多个 $j$ 成立, 与 $f\left(nx_0\right)\to0$ 矛盾. 故对每个 $\epsilon>0$, $\Omega$ 有界, 即存在 $X$ 使 $x>X$ 时 $\left|f\left(x\right)\right|\le\epsilon$; 由 $\epsilon$ 任意, $\lim_{x\to\infty}f\left(x\right)=0$.
+(3) 设 $\varepsilon>0$, 令 $\Omega=\left\{x>0:\left|f\left(x\right)\right|>\varepsilon\right\}$. 由 $f$ 连续与**定义 1.8 (连续映射)** 及**命题 1.14 (连续函数构成代数)**, $\Omega$ 是 $\left(0,\infty\right)$ 中的开集. 若 $\lim_{x\to\infty}f\left(x\right)\neq0$, 则存在 $\varepsilon>0$ 与 $x_k\to\infty$ 使 $\left|f\left(x_k\right)\right|>\varepsilon$, 即 $\Omega$ 无界, 于是第 (2) 小题给出 $x_0>0$ 与一列 $n_j\to\infty$ 使 $n_jx_0\in\Omega$, 即 $\left|f\left(n_jx_0\right)\right|>\varepsilon$ 对无穷多个 $j$ 成立, 与 $f\left(nx_0\right)\to0$ 矛盾. 故对每个 $\varepsilon>0$, $\Omega$ 有界, 即存在 $X$ 使 $x>X$ 时 $\left|f\left(x\right)\right|\le\varepsilon$; 由 $\varepsilon$ 任意, $\lim_{x\to\infty}f\left(x\right)=0$.
 
 $\blacksquare$
 

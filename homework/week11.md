@@ -22,10 +22,10 @@
 
 ### 解答 11.1
 
-(1) 记部分和 $S_n=\sum_{k=0}^{n}u_k$. 设 $\sum_k\left|u_k\right|$ 收敛, 则对任意 $\epsilon>0$ 存在 $N$ 使 $m>n\ge{}N$ 时 $\sum_{k=n+1}^{m}\left|u_k\right|<\epsilon$. 由三角不等式,
+(1) 记部分和 $S_n=\sum_{k=0}^{n}u_k$. 设 $\sum_k\left|u_k\right|$ 收敛, 则对任意 $\varepsilon>0$ 存在 $N$ 使 $m>n\ge{}N$ 时 $\sum_{k=n+1}^{m}\left|u_k\right|<\varepsilon$. 由三角不等式,
 
 $$
-\left|S_m-S_n\right|=\left|\sum_{k=n+1}^{m}u_k\right|\le\sum_{k=n+1}^{m}\left|u_k\right|<\epsilon,
+\left|S_m-S_n\right|=\left|\sum_{k=n+1}^{m}u_k\right|\le\sum_{k=n+1}^{m}\left|u_k\right|<\varepsilon,
 $$
 
 故 $\left\{S_n\right\}$ 是 Cauchy 列 (**定义 4.4 (Cauchy 列)**), 由 $E$ 完备 (**定义 4.5 (完备度量空间)**) 它收敛, 即级数收敛.
@@ -54,10 +54,10 @@ $$
 
 收敛, 故子列 $S_{\phi\left(m\right)}$ 收敛到某 $S\in{}E$.
 
-设 $\epsilon>0$, 取 $K$ 使 $2^{-K}<\frac{\epsilon}{2}$ 且 $m\ge{}K$ 时 $\left|S_{\phi\left(m\right)}-S\right|<\frac{\epsilon}{2}$. 对 $n\ge\phi\left(K\right)$,
+设 $\varepsilon>0$, 取 $K$ 使 $2^{-K}<\frac{\varepsilon}{2}$ 且 $m\ge{}K$ 时 $\left|S_{\phi\left(m\right)}-S\right|<\frac{\varepsilon}{2}$. 对 $n\ge\phi\left(K\right)$,
 
 $$
-\left|S_n-S\right|\le\left|S_n-S_{\phi\left(K\right)}\right|+\left|S_{\phi\left(K\right)}-S\right|<2^{-K}+\frac{\epsilon}{2}<\epsilon,
+\left|S_n-S\right|\le\left|S_n-S_{\phi\left(K\right)}\right|+\left|S_{\phi\left(K\right)}-S\right|<2^{-K}+\frac{\varepsilon}{2}<\varepsilon,
 $$
 
 故 $S_n\to{}S$. 于是 $E$ 中每个 Cauchy 列收敛, 由**定义 4.5 (完备度量空间)** $E$ 完备.
