@@ -130,7 +130,7 @@
 
 > **定义 11.12 (塌缩商)**
 > 
-> $X/\left\langle{}A\right\rangle$ 将子集 $A$ 捏成一点所得商空间. (题集 §5 Q11; "基础拓扑学"(修订版) 第4章, p57)
+> $X/\left\lang{}A\right\rang$ 将子集 $A$ 捏成一点所得商空间. (题集 §5 Q11; "基础拓扑学"(修订版) 第4章, p57)
 
 > **定义 11.13 ($n$-维环面)**
 > 
@@ -251,21 +251,21 @@ $\blacksquare$
 
 (塌缩) 证明:
 
-(1) 若 $A\subset{}X$ 是开 (或闭) 集, 则投影 $X\to{}X/\left\langle{}A\right\rangle$ 限制在 $X\setminus{}A$ 上是同胚;
+(1) 若 $A\subset{}X$ 是开 (或闭) 集, 则投影 $X\to{}X/\left\lang{}A\right\rang$ 限制在 $X\setminus{}A$ 上是同胚;
 
-(2) $CX/\left\langle{}X\right\rangle$ 与 $SX$ 同胚 (这里把 $X$ 等同于 $\pi\left(X\times\left\{0\right\}\right)\subset{}CX$).
+(2) $CX/\left\lang{}X\right\rang$ 与 $SX$ 同胚 (这里把 $X$ 等同于 $\pi\left(X\times\left\{0\right\}\right)\subset{}CX$).
 
 题集 §5 Q11.
 
 ### 解答 4.5
 
-(1) 记 $\pi:X\to{}X/\left\langle{}A\right\rangle$ 为商投影, 见**定义 11.12 (塌缩商)**. $\pi|_{X\setminus{}A}:X\setminus{}A\to\pi\left(X\setminus{}A\right)$ 连续且为双射, 这是因为 $X\setminus{}A$ 内任意两点不被粘合. 由**定义 3.23 (同胚)**, 下证 $\pi$ 为开映射.
+(1) 记 $\pi:X\to{}X/\left\lang{}A\right\rang$ 为商投影, 见**定义 11.12 (塌缩商)**. $\pi|_{X\setminus{}A}:X\setminus{}A\to\pi\left(X\setminus{}A\right)$ 连续且为双射, 这是因为 $X\setminus{}A$ 内任意两点不被粘合. 由**定义 3.23 (同胚)**, 下证 $\pi$ 为开映射.
 
 任取 $U\subset{}X\setminus{}A$, 考虑 $\pi^{-1}\left(\pi\left(U\right)\right)=U$, $A$ 开 (闭) 当且仅当 $U$ 开 (闭), 因此 $\pi$ 为开映射.
 
 $\blacksquare$
 
-(2) $CX/\left\langle{}X\right\rangle\cong{}SX$: 由**定义 11.6 (锥)**, $CX=X\times\left[0,1\right]/X\times\left\{1\right\}$. 在 $CX$ 中再把 $\pi\left(X\times\left\{0\right\}\right)$ 捏成一点, 等价于在 $X\times\left[0,1\right]$ 上把 $X\times\left\{0\right\}$ 与 $X\times\left\{1\right\}$ 各捏成一点. 这正是**定义 11.11 (悬垂)** 中的 $SX$:
+(2) $CX/\left\lang{}X\right\rang\cong{}SX$: 由**定义 11.6 (锥)**, $CX=X\times\left[0,1\right]/X\times\left\{1\right\}$. 在 $CX$ 中再把 $\pi\left(X\times\left\{0\right\}\right)$ 捏成一点, 等价于在 $X\times\left[0,1\right]$ 上把 $X\times\left\{0\right\}$ 与 $X\times\left\{1\right\}$ 各捏成一点. 这正是**定义 11.11 (悬垂)** 中的 $SX$:
 
 $$
 SX=X\times\left[-1,1\right]/\left(X\times\left\{-1\right\}\cup{}X\times\left\{1\right\}\right)=X\times\left[-1,1\right]/X\times\left\{-1\right\}/X\times\left\{1\right\}.

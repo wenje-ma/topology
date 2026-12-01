@@ -164,7 +164,7 @@
 
 > **定义 11.12 (塌缩商)**
 > 
-> $X/\left\langle{}A\right\rangle$ 将子集 $A$ 整捏成一点所得商空间. (题集 §5 Q11; "基础拓扑学"(修订版) 第4章, p57)
+> $X/\left\lang{}A\right\rang$ 将子集 $A$ 整捏成一点所得商空间. (题集 §5 Q11; "基础拓扑学"(修订版) 第4章, p57)
 
 > **定义 11.17 ($k$-染色与 $k$-可染色)**
 > 
@@ -250,7 +250,7 @@ $\blacksquare$
 
 (1) 锥空间 $CX$ 同胚于 $X\times\left[0,1\right)$ 的单点紧化;
 
-(2) 若 $A\subset{}X$ 闭, 则 $X/\left\langle{}A\right\rangle$ 同胚于 $X\setminus{}A$ 的单点紧化.
+(2) 若 $A\subset{}X$ 闭, 则 $X/\left\lang{}A\right\rang$ 同胚于 $X\setminus{}A$ 的单点紧化.
 
 题集 §5 Q12.
 
@@ -270,13 +270,13 @@ $Y^*$ 豪斯多夫: 若 $\left(x,t\right)\neq\left(y,s\right)$ 皆非 $\infty$, 
 
 $\blacksquare$
 
-(2) 由**定义 11.12 (塌缩商)**, $X/\left\langle{}A\right\rangle$ 把闭集 $A$ 整捏成一点 $\left\langle{}A\right\rangle$, 商映射 $\pi$ 在 $Z=X\setminus{}A$ 上单射; 由**定义 11.1 (商拓扑)**, $\pi$ 连续. $Z$ 豪斯多夫: $X$ 豪斯多夫 (题设), 由**定理 3.6 (豪斯多夫的遗传性)** 子空间仍豪斯多夫. $Z$ 局部紧 (按**定义 7.4 (局部紧空间)** 的等价表述): 对 $x\in{}Z$, 由**定义 3.10 (豪斯多夫空间)**, 对每个 $a\in{}A$ 有不相交开集 $U_a\ni{}x$, $V_a\ni{}a$; $A$ 是紧空间 $X$ 的闭子集, 由**定理 5.4 (闭子集紧)** 紧, 故 $A\subset\bigcup_{i=1}^{m}V_{a_i}$ 对某个有限子族成立; 令 $U=\bigcap_{i=1}^{m}U_{a_i}$, 由**定义 3.18 (拓扑空间)** $U$ 是含 $x$ 的开集且 $U\cap{}A=\emptyset$. 由**定义 3.26 (闭包)**, $\overline{U}\subset{}X\setminus\bigcup_{i=1}^{m}V_{a_i}\subset{}Z$ ($X\setminus\bigcup_iV_{a_i}$ 闭且含 $U$); $\overline{U}$ 是紧空间 $X$ 的闭子集, 由**定理 5.4 (闭子集紧)** 紧, 且是 $x$ 的紧邻域 (含 $x$ 的开邻域 $U$, 而 $U$ 在 $Z$ 中开). 故 $Z$ 局部紧.
+(2) 由**定义 11.12 (塌缩商)**, $X/\left\lang{}A\right\rang$ 把闭集 $A$ 整捏成一点 $\left\lang{}A\right\rang$, 商映射 $\pi$ 在 $Z=X\setminus{}A$ 上单射; 由**定义 11.1 (商拓扑)**, $\pi$ 连续. $Z$ 豪斯多夫: $X$ 豪斯多夫 (题设), 由**定理 3.6 (豪斯多夫的遗传性)** 子空间仍豪斯多夫. $Z$ 局部紧 (按**定义 7.4 (局部紧空间)** 的等价表述): 对 $x\in{}Z$, 由**定义 3.10 (豪斯多夫空间)**, 对每个 $a\in{}A$ 有不相交开集 $U_a\ni{}x$, $V_a\ni{}a$; $A$ 是紧空间 $X$ 的闭子集, 由**定理 5.4 (闭子集紧)** 紧, 故 $A\subset\bigcup_{i=1}^{m}V_{a_i}$ 对某个有限子族成立; 令 $U=\bigcap_{i=1}^{m}U_{a_i}$, 由**定义 3.18 (拓扑空间)** $U$ 是含 $x$ 的开集且 $U\cap{}A=\emptyset$. 由**定义 3.26 (闭包)**, $\overline{U}\subset{}X\setminus\bigcup_{i=1}^{m}V_{a_i}\subset{}Z$ ($X\setminus\bigcup_iV_{a_i}$ 闭且含 $U$); $\overline{U}$ 是紧空间 $X$ 的闭子集, 由**定理 5.4 (闭子集紧)** 紧, 且是 $x$ 的紧邻域 (含 $x$ 的开邻域 $U$, 而 $U$ 在 $Z$ 中开). 故 $Z$ 局部紧.
 
-构造双射 $\phi:X/\left\langle{}A\right\rangle\to{}Z^*$: 令 $\phi\left(\left[x\right]\right)=x$ 对 $x\in{}Z$, $\phi\left(\left\langle{}A\right\rangle\right)=\infty$. 由**定义 11.12 (塌缩商)** 的划分 ($A$ 整捏为一点, 其余单点), $\phi$ 是双射.
+构造双射 $\phi:X/\left\lang{}A\right\rang\to{}Z^*$: 令 $\phi\left(\left[x\right]\right)=x$ 对 $x\in{}Z$, $\phi\left(\left\lang{}A\right\rang\right)=\infty$. 由**定义 11.12 (塌缩商)** 的划分 ($A$ 整捏为一点, 其余单点), $\phi$ 是双射.
 
 $\phi$ 连续: 对 $Z^*$ 的开集 $W$, 若 $\infty\notin{}W$, 则 $W$ 在 $Z$ 中开; $Z=X\setminus{}A$ 是 $X$ 的开子集 ($A$ 闭, 由**定义 3.21 (闭集)**), 故 $W$ 在 $X$ 中开, 且 $\pi^{-1}\left(\phi^{-1}\left(W\right)\right)=W$ 开. 若 $\infty\in{}W$, 则 $W=\left(Z\setminus{}K\right)\cup\left\{\infty\right\}$ 其中 $K\subset{}Z$ 紧 (由**定义 7.5 (单点紧化)**); $X$ 豪斯多夫, 由**定理 5.5 (豪斯多夫中紧集闭)** $K$ 在 $X$ 中闭, 故 $\pi^{-1}\left(\phi^{-1}\left(W\right)\right)=X\setminus{}K$ 开. 由**定义 11.1 (商拓扑)**, $\phi$ 连续.
 
-$X/\left\langle{}A\right\rangle$ 紧: $\pi$ 连续, $X$ 紧, 由**定理 5.1 (紧空间连续像紧)**. $Z^*$ 豪斯多夫: 两点皆非 $\infty$ 时由 $Z$ 豪斯多夫及**定义 7.5 (单点紧化)** (不含 $\infty$ 的开集在 $Z^*$ 中开); 对 $\infty$ 与 $x\in{}Z$, 取上面的开集 $U$ 与紧集 $\overline{U}$, 则 $U$ 与 $\left(Z\setminus\overline{U}\right)\cup\left\{\infty\right\}$ 不相交 ($U\subset\overline{U}$), 后者是 $\infty$ 的邻域 (由**定义 7.5 (单点紧化)**). 由**定理 5.6 (紧豪斯多夫间的连续双射)**, $\phi$ 是同胚.
+$X/\left\lang{}A\right\rang$ 紧: $\pi$ 连续, $X$ 紧, 由**定理 5.1 (紧空间连续像紧)**. $Z^*$ 豪斯多夫: 两点皆非 $\infty$ 时由 $Z$ 豪斯多夫及**定义 7.5 (单点紧化)** (不含 $\infty$ 的开集在 $Z^*$ 中开); 对 $\infty$ 与 $x\in{}Z$, 取上面的开集 $U$ 与紧集 $\overline{U}$, 则 $U$ 与 $\left(Z\setminus\overline{U}\right)\cup\left\{\infty\right\}$ 不相交 ($U\subset\overline{U}$), 后者是 $\infty$ 的邻域 (由**定义 7.5 (单点紧化)**). 由**定理 5.6 (紧豪斯多夫间的连续双射)**, $\phi$ 是同胚.
 
 $\blacksquare$
 
