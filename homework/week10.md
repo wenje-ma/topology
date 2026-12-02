@@ -42,7 +42,7 @@
 
 ### 解答 10.1
 
-(1) 设 $\delta>0$. 取点 $x_i$ 满足 $d(x_i,x_{i-1})>\delta$. 该过程必在有限步停止, 否则无法保证任意无穷子集都有一个极限点. 设过程停在 $x_1,\dots,x_N$. 由停止条件, 对每个 $x\in{}X$ 存在 $i\le{}N$ 使 $d\left(x,x_i\right)<\delta$, 否则 $x$ 会被选入, 与停止条件矛盾. 故 $X$ 被 $B\left(x_i,\delta\right)$ 覆盖. $\blacksquare$
+(1) 设 $\delta>0$. 取点 $x_i$ 满足 $d\left(x_i,x_{i-1}\right)>\delta$. 该过程必在有限步停止, 否则无法保证任意无穷子集都有一个极限点. 设过程停在 $x_1,\dots,x_N$. 由停止条件, 对每个 $x\in{}X$ 存在 $i\le{}N$ 使 $d\left(x,x_i\right)<\delta$, 否则 $x$ 会被选入, 与停止条件矛盾. 故 $X$ 被 $B\left(x_i,\delta\right)$ 覆盖. $\blacksquare$
 
 (2) 对每个 $n\ge1$, 由 (1) 知, 存在有限集 $C_n$ 使 $X=\bigcup_{c\in{}C_n}B\left(c,\frac{1}{n}\right)$. 令 $C=\bigcup_nC_n$, 它是可数集. 对任意 $x\in{}X$ 与 $n$, 存在 $c\in{}C_n\subset{}C$ 使 $d\left(x,c\right)<\frac{1}{n}$, 故 $x$ 属于 $\overline{C}$. 由**定义 1.12 (稠密与可分)** $C$ 可数稠密, $X$ 可分. $\blacksquare$
 

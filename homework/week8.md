@@ -50,7 +50,7 @@
 
 (1) 正定性: $\delta\left(x,y\right)\ge0$, 且 $\delta\left(x,y\right)=0$ 当且仅当 $\frac{1}{x}=\frac{1}{y}$ 当且仅当 $x=y$. $\blacksquare$ 对称性显然. $\blacksquare$ 三角不等式: $\delta\left(x,z\right)=\left|\frac{1}{x}-\frac{1}{z}\right|\le\left|\frac{1}{x}-\frac{1}{y}\right|+\left|\frac{1}{y}-\frac{1}{z}\right|=\delta\left(x,y\right)+\delta\left(y,z\right)$. $\blacksquare$
 
-(2) 令 $\varphi\left(x\right)=\frac{1}{x}$, $B_\delta\left(x,r\right)=\left\{y:\delta\left(x,y\right)<{}r\right\}$ 与 $B\left(u,r\right)=\left\{v:\left|v-u\right|<{}r\right\}$. 则 $\delta$-开集 $B_\delta\left(x,r\right)=\varphi^{-1}\left(B\left(\varphi\left(x\right),r\right)\right)$, 由**定义 1.8 (连续映射)**, $\varphi$ 连续, 故它是通常拓扑下的开集; $\blacksquare$ 反之, 通常拓扑下的开集 $B(\varphi(x),r)=\varphi(B_\delta(x,r))$, 且 $\varphi$ 是双射, 故它是 $\delta$-开集. $\blacksquare$
+(2) 令 $\varphi\left(x\right)=\frac{1}{x}$, $B_\delta\left(x,r\right)=\left\{y:\delta\left(x,y\right)<{}r\right\}$ 与 $B\left(u,r\right)=\left\{v:\left|v-u\right|<{}r\right\}$. 则 $\delta$-开集 $B_\delta\left(x,r\right)=\varphi^{-1}\left(B\left(\varphi\left(x\right),r\right)\right)$, 由**定义 1.8 (连续映射)**, $\varphi$ 连续, 故它是通常拓扑下的开集; $\blacksquare$ 反之, 通常拓扑下的开集 $B\left(\varphi\left(x\right),r\right)=\varphi\left(B_\delta\left(x,r\right)\right)$, 且 $\varphi$ 是双射, 故它是 $\delta$-开集. $\blacksquare$
 
 (3) 取 $x_n=n$. 对 $m,n$ 有 $\delta\left(x_n,x_m\right)=\left|\frac{1}{n}-\frac{1}{m}\right|\to0$ ($m,n\to\infty$), 故 $\left\{x_n\right\}$ 是**定义 4.4 (Cauchy 列)**. 若它在 $\left(0,\infty\right)$ 中 $\delta$-收敛到 $x$, 则 $\frac{1}{n}=\varphi\left(x_n\right)\to\varphi\left(x\right)=\frac{1}{x}=0$ 矛盾. 由**定义 4.5 (完备度量空间)** 知 $\left(\left(0,\infty\right),\delta\right)$ 不完备. $\blacksquare$
 
