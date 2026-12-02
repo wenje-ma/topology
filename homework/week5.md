@@ -60,7 +60,7 @@
 
 ### 解答 5.1
 
-(0) 在有限维的 $\mathbb{R}$ 线性空间 $E$ 中, 设 $x,y\in{}E$, 则线性映射 $u$ 满足 $\|u(x)-u(y)\|=\|u(x-y)\|\le\|u\|\|x-y\|$, 这正是利普西茨连续, 故连续. $\blacksquare$
+(0) 在有限维的 $\mathbb{R}$ 线性空间 $E$ 中, 设 $x,y\in{}E$, 则线性映射 $u$ 满足 $\left\|u(x)-u(y)\right\|=\left\|u(x-y)\right\|\le\left\|u\right\|\left\|x-y\right\|$, 这正是利普西茨连续, 故连续. $\blacksquare$
 
 (1) 由 (0) 与连续函数的复合连续, $u_n$ 连续; $K$ 紧, 由**定理 3.2 (连续像紧)** $u_n(K)$ 紧. $\blacksquare$ $u_n(x)$ 是 $K$ 中 $n$ 个点的凸组合, 由**定义 2.3 (凸集)** $u_n(x)\in{}K$, 则 $u_n(K)$ 是凸集合. $\blacksquare$
 
@@ -70,4 +70,4 @@
 
 (4) 记 $G_n=u_{n!}(K)$. 由 (3) 知 $\{G_n\}$ 递减, 每个 $G_n$ 由 (1) 知其紧且非空, 凸. 赋范空间是 Hausdorff 空间, 故由**定理 3.4 (Hausdorff 空间中紧集闭)** 每个 $G_n$ 闭. 递减闭集族具有有限交性质, 由**定理 3.5 (有限交性质)** $\bigcap_nG_n$ 非空. 而紧与凸易证其继承. $\blacksquare$ 由 (3) 知 $\bigcap_{n}u_{n!}(K)\subset\bigcap_nu_n(K)$; 反向包含由 $\{n!\}\subset\mathbb{N}$ 故显易证. $\blacksquare$
 
-(5) 设 $x\in\bigcap_nu_n(K)$. 由 $u_1=\operatorname{Id}_E$ 与第 (4) 小题的等式, $x\in{}K$. 对每个 $n$ 存在 $y_n\in{}K$ 使 $x=u_n(y_n)=\frac{1}{n}\sum_{k=0}^{n-1}u^k(y_n)$, 于是 $x-u(x)=\frac{1}{n}(y_n-u^n(y_n))$. 两端取范数, 由 $y_n,u^n(y_n)\in{}K$ 与**定理 3.7 (紧集上的极值)** (函数 $|\cdot|$ 在 $K$ 上有上界 $M$) 得 $|x-u(x)|\le\frac{2M}{n}\to0$. $\blacksquare$
+(5) 设 $x\in\bigcap_nu_n(K)$. 由 $u_1=\operatorname{Id}_E$ 与第 (4) 小题的等式, $x\in{}K$. 对每个 $n$ 存在 $y_n\in{}K$ 使 $x=u_n(y_n)=\frac{1}{n}\sum_{k=0}^{n-1}u^k(y_n)$, 于是 $x-u(x)=\frac{1}{n}(y_n-u^n(y_n))$. 两端取范数, 由 $y_n,u^n(y_n)\in{}K$ 与**定理 3.7 (紧集上的极值)** (函数 $\left|\cdot\right|$ 在 $K$ 上有上界 $M$) 得 $\left|x-u(x)\right|\le\frac{2M}{n}\to0$. $\blacksquare$

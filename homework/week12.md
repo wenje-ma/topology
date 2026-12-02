@@ -22,7 +22,7 @@
 
 > **命题 5.2 (线性映射连续的条件)**
 > 
-> 赋范线性空间之间的线性映射连续当且仅当它在 $0$ 连续, 当且仅当存在 $C$ 使 $|f(x)|\le{}C|x|$. (讲义第 5 讲, p17)
+> 赋范线性空间之间的线性映射连续当且仅当它在 $0$ 连续, 当且仅当存在 $C$ 使 $\left|f(x)\right|\le{}C\left|x\right|$. (讲义第 5 讲, p17)
 
 ## 12.1 (Banach 空间上逐点有限次归零的线性映射)
 
@@ -46,7 +46,7 @@
 
 (2) 由假设 $X=\bigcup_nF_n$. 由**定义 5.1 (拓扑向量空间)** Banach 空间完备, 故由**定理 4.10 (Baire 纲定理)** 某个 $F_N$ 有内点. $\blacksquare$
 
-(3) 设闭子空间 $F_N$ 含球 $B(x_0,r)$. 对 $x\neq0$, 向量 $x_0+\frac{r}{2|x|}x\in{}B(x_0,r)\subset{}F_N$, 而 $x_0\in{}F_N$, 由线性得 $x\in{}F_N$. $x$ 任意故 $F_N=X$. $\blacksquare$
+(3) 设闭子空间 $F_N$ 含球 $B(x_0,r)$. 对 $x\neq0$, 向量 $x_0+\frac{r}{2\left|x\right|}x\in{}B(x_0,r)\subset{}F_N$, 而 $x_0\in{}F_N$, 由线性得 $x\in{}F_N$. $x$ 任意故 $F_N=X$. $\blacksquare$
 
 (4) $F_N=X$ 即对一切 $x\in{}X$ 有 $f^N(x)=0$, 故 $f^N=0$, $f$ 幂零. $\blacksquare$
 

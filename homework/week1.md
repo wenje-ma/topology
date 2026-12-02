@@ -38,7 +38,7 @@
 
 (0) 依据**定义 1.6 (拓扑基)**, $\mathbb{Z}=S(1,0)$; 定义 $S_1=S(a_1,b_1)$, $S_2=S(a_2,b_2)$, 令 $x\in{}S_1\cap{}S_2$. 而 $S_1\cap{}S_2$ 是两个数列的交, 仍是一个数列, 故可令 $S_3=S_1\cap{}S_2$, 即 $x\in{}S_3$, $S$ 确实是富斯滕贝格拓扑的基. $\blacksquare$ 因为全集, 空集即开又闭, 且依据 **定义 1.6 (拓扑基)**, $\mathbb{Z}$ 的子集是开集当且仅当该子集是 $S(a,b)$ 的并. $\blacksquare$
 
-(1) ($arrow$) 已知 $U$ 开, $x\in{}U$. 由**定理 1.7 (基判据)**, 存在基元素 $S(a,b)$ 使 $x\in{}S(a,b)\subset{}U$, 进而有 $S(a,x)\subset{}U$. $\blacksquare$ ($arrow$) 已知任意的 $x\in{}U$, 都存在 $a\ne0$ 使得 $S(a,x)\subset{}U$. 对每个 $x\in{}U$ 取 $a_x$ 使 $S(a_x,x)\subset{}U$. 由于 $U=\bigcup_{x\in{}U}x$, 则 $U=\bigcup_{x\in{}U}S(a_x,x)$. 由**定义 1.6 (拓扑基)** $U$ 开. $\blacksquare$
+(1) ($\Rightarrow$) 已知 $U$ 开, $x\in{}U$. 由**定理 1.7 (基判据)**, 存在基元素 $S(a,b)$ 使 $x\in{}S(a,b)\subset{}U$, 进而有 $S(a,x)\subset{}U$. $\blacksquare$ ($\Leftarrow$) 已知任意的 $x\in{}U$, 都存在 $a\ne0$ 使得 $S(a,x)\subset{}U$. 对每个 $x\in{}U$ 取 $a_x$ 使 $S(a_x,x)\subset{}U$. 由于 $U=\bigcup_{x\in{}U}x$, 则 $U=\bigcup_{x\in{}U}S(a_x,x)$. 由**定义 1.6 (拓扑基)** $U$ 开. $\blacksquare$
 
 (2) 由**定义 1.6 (拓扑基)**, $S(a,b)$ 开. $\blacksquare$ 由于 $\mathbb{Z}=\bigcup_{b=0}^{a-1}S(a,b)$, 则 $\mathbb{Z}$ 去掉一个 $S(a,b)$ 后, 剩余的仍然是 $S$ 的并, 故仍开. 由**定义 1.3 (闭集)**, $S(a,b)$ 闭, 故既开又闭. $\blacksquare$
 
