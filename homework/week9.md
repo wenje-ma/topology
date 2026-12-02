@@ -90,4 +90,4 @@
 
 (3) 由**定理 4.6 (完备空间的闭子集完备)**, 闭情形易证. $\blacksquare$ 对于开情形, 取 $X=\mathbb{R}$, $O=(0,1)$. 序列 $x_n=\frac{1}{n}$ 在 $(0,1)$ 中 Cauchy (**定义 4.4 (Cauchy 列)**); 若它在 $(0,1)$ 的子空间度量下收敛到 $x$, 则它作为 $\mathbb{R}$ 中的序列也收敛到 $x$, 而 $\frac{1}{n}\to0$ 于 $\mathbb{R}$ 且极限唯一, 但 $x=0\notin{}O$ 矛盾. 由**定义 4.5 (完备度量空间)** $(O,d)$ 不完备. $\blacksquare$
 
-(4) 只需构造一个 $d'$, 保证其在边界时爆炸, 从而筛出原本极限在边界的 Cauchy 列. 令 $g(x)=d(x,X-O)=\inf\{d(x,y):y\in{}X-O\}$, $\phi(x)=\frac{1}{g(x)}$, 及 $d'(x,y)=d(x,y)+\left|\phi(x)-\phi(y)\right|$. 易证 $d'$ 是 $O$ 上的度量, 且 $d\le{}d'$. $\blacksquare$ 当一列 Cauchy 列 $\{x_n\}\to{}x\in{}O$ 时与 $d$ 情形相同; 当一列 Cauchy 列 $\{x_n\}\to{}x\in\partial{}O$ 时, 此时 $\phi(x_n)=\frac{1}{g(x_n)}\to+\infty$, 说明此时的 $\{x_n\}$ 不再是 Cauchy 列. 因此 $(O,d')$ 完备. $\blacksquare$
+(4) 只需构造一个 $d'$, 保证其在边界时爆炸, 从而筛出原本极限在边界的 Cauchy 列. 令 $g(x)=d(x,X-O)=\inf\{d(x,y):y\in{}X-O\}$, $\phi(x)=\frac{1}{g(x)}$, 及 $d'(x,y)=d(x,y)+\lvert\phi(x)-\phi(y)\rvert$. 易证 $d'$ 是 $O$ 上的度量, 且 $d\le{}d'$. $\blacksquare$ 当一列 Cauchy 列 $\{x_n\}\to{}x\in{}O$ 时与 $d$ 情形相同; 当一列 Cauchy 列 $\{x_n\}\to{}x\in\partial{}O$ 时, 此时 $\phi(x_n)=\frac{1}{g(x_n)}\to+\infty$, 说明此时的 $\{x_n\}$ 不再是 Cauchy 列. 因此 $(O,d')$ 完备. $\blacksquare$
