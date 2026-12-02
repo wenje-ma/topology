@@ -10,7 +10,7 @@
 
 > **定义 1.11 (闭包, 内部与边界)**
 > 
-> $A\subset{}X$ 的闭包 $\overline{A}$ 是包含 $A$ 的最小闭集; 内部是含于 $A$ 的最大开集; 边界是 $\overline{A}$ 与内部的差. (讲义第 1 讲, p17)
+> $A\subset{}X$ 的闭包 $\bar{A}$ 是包含 $A$ 的最小闭集; 内部是含于 $A$ 的最大开集; 边界是 $\bar{A}$ 与内部的差. (讲义第 1 讲, p17)
 
 > **命题 1.14 (连续函数构成代数)**
 > 
@@ -42,7 +42,7 @@
 
 > **定理 2.6 (夹逼与闭包保持连通)**
 > 
-> 若 $E$ 连通且 $E\subset{}D\subset\overline{E}$, 则 $D$ 连通; 特别地连通集的闭包连通. (讲义第 2 讲, p20)
+> 若 $E$ 连通且 $E\subset{}D\subset\bar{E}$, 则 $D$ 连通; 特别地连通集的闭包连通. (讲义第 2 讲, p20)
 
 ## 2.1 (差商的像与导函数的值域)
 
@@ -52,7 +52,7 @@
 
 (2) 考虑在 $A$ 上定义的实函数 $F(x,y)=\frac{f(x)-f(y)}{x-y}$. 证明 $\Gamma=F(A)$ 是 $\mathbb{R}$ 中的连通集;
 
-(3) 证明 $\Gamma\subset{}f'(I)\subset\overline{\Gamma}$;
+(3) 证明 $\Gamma\subset{}f'(I)\subset\bar{\Gamma}$;
 
 (4) 证明 $f'(I)$ 是 $\mathbb{R}$ 中的区间.
 
@@ -64,6 +64,6 @@
 
 (2) $f$ 可微故 $F(x,y)=\frac{f(x)-f(y)}{x-y}$ 连续. 由 (2) 知 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F(A)$ 连通. $\blacksquare$
 
-(3) ($\Gamma\subset{}f'(I)$) 由微分中值定理, 存在 $c\in(x,y)\in{}A\subset{}I$ 使 $F(x,y)=\frac{f(x)-f(y)}{x-y}=f'(c)$, 故 $\Gamma\subset{}f'(I)$. $\blacksquare$ ($f'(I)\subset\overline{\Gamma}$) 设 $x\in{}I$. 由导数定义, 存在 $y_n\in{}I\setminus\{x\}$ 使 $y_n\to{}x$ 使得 $f'(x)=\lim_{n\to\infty}\frac{f(x)-f(y_n)}{x-y_n}=\lim_{n\to\infty}F(x,y_n)\in\overline{\Gamma}$. $\blacksquare$
+(3) ($\Gamma\subset{}f'(I)$) 由微分中值定理, 存在 $c\in(x,y)\in{}A\subset{}I$ 使 $F(x,y)=\frac{f(x)-f(y)}{x-y}=f'(c)$, 故 $\Gamma\subset{}f'(I)$. $\blacksquare$ ($f'(I)\subset\bar{\Gamma}$) 设 $x\in{}I$. 由导数定义, 存在 $y_n\in{}I\setminus\{x\}$ 使 $y_n\to{}x$ 使得 $f'(x)=\lim_{n\to\infty}\frac{f(x)-f(y_n)}{x-y_n}=\lim_{n\to\infty}F(x,y_n)\in\bar{\Gamma}$. $\blacksquare$
 
-(4) 由 (3), $\Gamma$ 与 $\overline{\Gamma}$ 均是区间, 则 $f'(I)$ 也是区间. $\blacksquare$
+(4) 由 (3), $\Gamma$ 与 $\bar{\Gamma}$ 均是区间, 则 $f'(I)$ 也是区间. $\blacksquare$

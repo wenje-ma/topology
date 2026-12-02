@@ -34,7 +34,7 @@
 
 ## 6.1 (de Bruijn-Erdős 定理)
 
-考虑无向图 $G$, 顶点集 $V$, 边集 $E$; $E$ 中元素记为 $(x,y)=(y,x)$ ($x,y\in{}V$), 两个顶点也可以不被边连接. 称 $G$ 为有限图, 若 $E$ 有限. 称 $\widetilde{G}=(\widetilde{V},\widetilde{E})$ 是 $G=(V,E)$ 的子图, 若 $\widetilde{V}=V$ 且 $\widetilde{E}\subset{}E$ (只删边). 称 $f:V\to\{1,\dots,k\}$ 是 $G$ 的 $k$ 染色, 若对任意边 $(x,y)\in{}E$ 有 $f(x)\neq{}f(y)$; 存在这样的 $f$ 时称 $G$ 可 $k$ 染色.
+考虑无向图 $G$, 顶点集 $V$, 边集 $E$; $E$ 中元素记为 $(x,y)=(y,x)$ ($x,y\in{}V$), 两个顶点也可以不被边连接. 称 $G$ 为有限图, 若 $E$ 有限. 称 $\tilde{G}=(\tilde{V},\tilde{E})$ 是 $G=(V,E)$ 的子图, 若 $\tilde{V}=V$ 且 $\tilde{E}\subset{}E$ (只删边). 称 $f:V\to\{1,\dots,k\}$ 是 $G$ 的 $k$ 染色, 若对任意边 $(x,y)\in{}E$ 有 $f(x)\neq{}f(y)$; 存在这样的 $f$ 时称 $G$ 可 $k$ 染色.
 
 (0) 考虑 $\{1,\dots,k\}$ 上的离散拓扑. 证明在这个拓扑下 $\{1,\dots,k\}$ 紧致;
 

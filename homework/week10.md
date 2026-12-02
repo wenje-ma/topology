@@ -10,7 +10,7 @@
 
 > **定义 1.12 (稠密与可分)**
 > 
-> 称 $A\subset{}X$ 稠密, 若 $\overline{A}=X$; 有可数稠密子集的空间称为可分的. (讲义第 1 讲, p17)
+> 称 $A\subset{}X$ 稠密, 若 $\bar{A}=X$; 有可数稠密子集的空间称为可分的. (讲义第 1 讲, p17)
 
 > **定义 1.13 (极限点与孤立点)**
 > 
@@ -44,10 +44,10 @@
 
 (1) 设 $\delta>0$. 取点 $x_i$ 满足 $d(x_i,x_{i-1})>\delta$. 该过程必在有限步停止, 否则无法保证任意无穷子集都有一个极限点. 设过程停在 $x_1,\dots,x_N$. 由停止条件, 对每个 $x\in{}X$ 存在 $i\le{}N$ 使 $d(x,x_i)<\delta$, 否则 $x$ 会被选入, 与停止条件矛盾. 故 $X$ 被 $B(x_i,\delta)$ 覆盖. $\blacksquare$
 
-(2) 对每个 $n\ge1$, 由 (1) 知, 存在有限集 $C_n$ 使 $X=\bigcup_{c\in{}C_n}B(c,\frac{1}{n})$. 令 $C=\bigcup_nC_n$, 它是可数集. 对任意 $x\in{}X$ 与 $n$, 存在 $c\in{}C_n\subset{}C$ 使 $d(x,c)<\frac{1}{n}$, 故 $x$ 属于 $\overline{C}$. 由**定义 1.12 (稠密与可分)** $C$ 可数稠密, $X$ 可分. $\blacksquare$
+(2) 对每个 $n\ge1$, 由 (1) 知, 存在有限集 $C_n$ 使 $X=\bigcup_{c\in{}C_n}B(c,\frac{1}{n})$. 令 $C=\bigcup_nC_n$, 它是可数集. 对任意 $x\in{}X$ 与 $n$, 存在 $c\in{}C_n\subset{}C$ 使 $d(x,c)<\frac{1}{n}$, 故 $x$ 属于 $\bar{C}$. 由**定义 1.12 (稠密与可分)** $C$ 可数稠密, $X$ 可分. $\blacksquare$
 
 (3) 令 $\mathcal{B}=\{B(c,q):c\in{}C,q\in\mathbb{Q}_{>0}\}$, 它是可数集. $\blacksquare$ 验证**定义 1.6 (拓扑基)** 的条件: 每个 $B(c,q)$ 是开集; $\bigcup\mathcal{B}=X$. 加细: 设 $x\in{}B(c_1,q_1)\cap{}B(c_2,q_2)$, 由于 $C$ 可数稠密且有理数稠密, 故存在一个 $B(c,q)$ 满足 $x\in{}B(c,q)\subset{}B(c_1,q_1)\cap{}B(c_2,q_2)$. 故 $\mathcal{B}$ 是 $X$ 的可数基. $\blacksquare$
 
 (4) 设 $\{U_i\}$ 是 $X$ 的开覆盖, $\mathcal{B}$ 是 (3) 的可数基. 由于 $\bigcup_{i\in{}I}U_i\supset{}X=\bigcup\mathcal{B}$, 则每个开覆盖都有可数子覆盖. $\blacksquare$ 反设可数子覆盖没有有限子覆盖. 则对每个 $m$ 存在 $x_m\in{}X-\bigcup_{j\le{}m}U_{i(j)}$. 故 $\{x_m\}$ 无穷, 否则与其没有有限子覆盖矛盾. 由假设有极限点 $x$, 其必落在某 $B_k$, 由 (1) 知 $B_k$ 中必含 $\{x_m\}$ 中无穷多个点. 取 $B_k\in\mathcal{B}$ 即被有限子覆盖盖住了, 与假设矛盾. 故有可数覆盖必有有限子覆盖, 由**定义 3.1 (开覆盖与紧致)** $X$ 紧致. $\blacksquare$
 
-(5) 由第 (4) 小题 $K$ 紧, 故由**定理 4.2 (序列紧度量空间有可数基)** $K$ 有可数基 $\{V_\alpha\}$, 在每个非空 $V_\alpha$ 中取一点得可数集 $D$, 则 $\overline{D}=K$, 由**定义 1.12 (稠密与可分)** $K$ 可分. $\blacksquare$
+(5) 由第 (4) 小题 $K$ 紧, 故由**定理 4.2 (序列紧度量空间有可数基)** $K$ 有可数基 $\{V_\alpha\}$, 在每个非空 $V_\alpha$ 中取一点得可数集 $D$, 则 $\bar{D}=K$, 由**定义 1.12 (稠密与可分)** $K$ 可分. $\blacksquare$
