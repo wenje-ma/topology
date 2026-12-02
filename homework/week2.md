@@ -6,7 +6,7 @@
 
 > **命题 1.9 (连续的复合与基上的判定)**
 > 
-> 连续映射的复合连续; 验证 $f:X\to{}Y$ 连续只需对 $Y$ 的基元素 $U$ 验证 $f^{-1}\left(U\right)$ 开. (讲义第 1 讲, p14)
+> 连续映射的复合连续; 验证 $f:X\to{}Y$ 连续只需对 $Y$ 的基元素 $U$ 验证 $f^{-1}(U)$ 开. (讲义第 1 讲, p14)
 
 > **定义 1.11 (闭包, 内部与边界)**
 > 
@@ -14,7 +14,7 @@
 
 > **命题 1.14 (连续函数构成代数)**
 > 
-> 设 $C\left(X\right)$ 是 $X$ 上连续实值函数之集, 则它对加法与乘法封闭, 含常值 $1$, 且绝对值仍连续. (讲义第 1 讲, p22)
+> 设 $C(X)$ 是 $X$ 上连续实值函数之集, 则它对加法与乘法封闭, 含常值 $1$, 且绝对值仍连续. (讲义第 1 讲, p22)
 
 > **定义 1.15 (邻域与序列收敛)**
 > 
@@ -26,7 +26,7 @@
 
 > **定理 2.2 (连续像连通)**
 > 
-> 若 $f:X\to{}Y$ 连续且 $X$ 连通, 则 $f\left(X\right)$ 连通. (讲义第 2 讲, p14)
+> 若 $f:X\to{}Y$ 连续且 $X$ 连通, 则 $f(X)$ 连通. (讲义第 2 讲, p14)
 
 > **定义 2.3 (凸集)**
 > 
@@ -48,22 +48,22 @@
 
 考虑一个可微的函数 $f:\mathbb{R}\to\mathbb{R}$, 不假设 $f'$ 连续. 考虑 $\mathbb{R}$ 上的非平凡开区间 $I$.
 
-(1) 考虑集合 $A=\left\{\left(x,y\right)\in{}I^2:x<{}y\right\}$. 证明 $A$ 在最自然的拓扑下是连通集;
+(1) 考虑集合 $A=\{(x,y)\in{}I^2:x<{}y\}$. 证明 $A$ 在最自然的拓扑下是连通集;
 
-(2) 考虑在 $A$ 上定义的实函数 $F\left(x,y\right)=\frac{f\left(x\right)-f\left(y\right)}{x-y}$. 证明 $\Gamma=F\left(A\right)$ 是 $\mathbb{R}$ 中的连通集;
+(2) 考虑在 $A$ 上定义的实函数 $F(x,y)=\frac{f(x)-f(y)}{x-y}$. 证明 $\Gamma=F(A)$ 是 $\mathbb{R}$ 中的连通集;
 
-(3) 证明 $\Gamma\subset{}f'\left(I\right)\subset\overline{\Gamma}$;
+(3) 证明 $\Gamma\subset{}f'(I)\subset\overline{\Gamma}$;
 
-(4) 证明 $f'\left(I\right)$ 是 $\mathbb{R}$ 中的区间.
+(4) 证明 $f'(I)$ 是 $\mathbb{R}$ 中的区间.
 
 2024 年卷 A 题一.
 
 ### 解答 2.1
 
-(1) $I\times{}I$ 上最自然的拓扑即乘积拓扑. 由**定义 2.3 (凸集)**, 设 $\left(x_1,y_1\right),\left(x_2,y_2\right)\in{}A$, $t\in\left[0,1\right]$. 则 $\left(1-t\right)x_1+tx_2<\left(1-t\right)y_1+ty_2$, 故 $\left(\left(1-t\right)x_1+tx_2,\left(1-t\right)y_1+ty_2\right)\in{}A$, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通. $\blacksquare$
+(1) $I\times{}I$ 上最自然的拓扑即乘积拓扑. 由**定义 2.3 (凸集)**, 设 $(x_1,y_1),(x_2,y_2)\in{}A$, $t\in[0,1]$. 则 $(1-t)x_1+tx_2<(1-t)y_1+ty_2$, 故 $((1-t)x_1+tx_2,(1-t)y_1+ty_2)\in{}A$, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通. $\blacksquare$
 
-(2) $f$ 可微故 $F\left(x,y\right)=\frac{f\left(x\right)-f\left(y\right)}{x-y}$ 连续. 由 (2) 知 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F\left(A\right)$ 连通. $\blacksquare$
+(2) $f$ 可微故 $F(x,y)=\frac{f(x)-f(y)}{x-y}$ 连续. 由 (2) 知 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F(A)$ 连通. $\blacksquare$
 
-(3) ($\Gamma\subset{}f'\left(I\right)$) 由微分中值定理, 存在 $c\in\left(x,y\right)\in{}A\subset{}I$ 使 $F\left(x,y\right)=\frac{f\left(x\right)-f\left(y\right)}{x-y}=f'\left(c\right)$, 故 $\Gamma\subset{}f'\left(I\right)$. $\blacksquare$ ($f'\left(I\right)\subset\overline{\Gamma}$) 设 $x\in{}I$. 由导数定义, 存在 $y_n\in{}I\setminus\left\{x\right\}$ 使 $y_n\to{}x$ 使得 $f'\left(x\right)=\lim_{n\to\infty}\frac{f\left(x\right)-f\left(y_n\right)}{x-y_n}=\lim_{n\to\infty}F\left(x,y_n\right)\in\overline{\Gamma}$. $\blacksquare$
+(3) ($\Gamma\subset{}f'(I)$) 由微分中值定理, 存在 $c\in(x,y)\in{}A\subset{}I$ 使 $F(x,y)=\frac{f(x)-f(y)}{x-y}=f'(c)$, 故 $\Gamma\subset{}f'(I)$. $\blacksquare$ ($f'(I)\subset\overline{\Gamma}$) 设 $x\in{}I$. 由导数定义, 存在 $y_n\in{}I\setminus\{x\}$ 使 $y_n\to{}x$ 使得 $f'(x)=\lim_{n\to\infty}\frac{f(x)-f(y_n)}{x-y_n}=\lim_{n\to\infty}F(x,y_n)\in\overline{\Gamma}$. $\blacksquare$
 
-(4) 由 (3), $\Gamma$ 与 $\overline{\Gamma}$ 均是区间, 则 $f'\left(I\right)$ 也是区间. $\blacksquare$
+(4) 由 (3), $\Gamma$ 与 $\overline{\Gamma}$ 均是区间, 则 $f'(I)$ 也是区间. $\blacksquare$

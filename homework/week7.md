@@ -10,7 +10,7 @@
 
 > **定义 1.8 (连续映射)**
 > 
-> 称 $f:X\to{}Y$ 连续, 若对任意开集 $U\subset{}Y$, 原像 $f^{-1}\left(U\right)$ 是 $X$ 中的开集. (讲义第 1 讲, p14)
+> 称 $f:X\to{}Y$ 连续, 若对任意开集 $U\subset{}Y$, 原像 $f^{-1}(U)$ 是 $X$ 中的开集. (讲义第 1 讲, p14)
 
 > **定义 1.15 (邻域与序列收敛)**
 > 
@@ -26,24 +26,24 @@
 
 > **定理 4.10 (Baire 纲定理)**
 > 
-> 若 $X$ 是完备度量空间, $\left\{U_i\right\}_{i\ge1}$ 是一列稠密开集, 则 $\bigcap_iU_i$ 稠密. 等价地, 若 $X$ 完备且 $X$ 是一列递增闭集之并, 则其中某个闭集有内点.  (讲义第 4 讲, p31)
+> 若 $X$ 是完备度量空间, $\{U_i\}_{i\ge1}$ 是一列稠密开集, 则 $\bigcap_iU_i$ 稠密. 等价地, 若 $X$ 完备且 $X$ 是一列递增闭集之并, 则其中某个闭集有内点.  (讲义第 4 讲, p31)
 
-## 7.1 ($\left\{f\left(nx\right)\right\}$ 收敛到零蕴含 $f$ 在无穷远处趋于零)
+## 7.1 ($\{f(nx)\}$ 收敛到零蕴含 $f$ 在无穷远处趋于零)
 
-设 $f:\mathbb{R}_{\ge0}\to\mathbb{R}$ 是一个连续函数, 并且对任意的 $x>0$, 数列 $\left\{f\left(nx\right)\right\}_{n\ge1}$ 都收敛到 $0$.
+设 $f:\mathbb{R}_{\ge0}\to\mathbb{R}$ 是一个连续函数, 并且对任意的 $x>0$, 数列 $\{f(nx)\}_{n\ge1}$ 都收敛到 $0$.
 
-(1) 取定 $\varepsilon>0$, 考虑集合 $F_n=\left\{x\ge0:\forall{}p\in\mathbb{N},p\ge{}n,\left|f\left(px\right)\right|\le\varepsilon\right\}$. 证明对任意 $n\ge0$, $F_n$ 都是闭集;
+(1) 取定 $\varepsilon>0$, 考虑集合 $F_n=\{x\ge0:\forall{}p\in\mathbb{N},p\ge{}n,|f(px)|\le\varepsilon\}$. 证明对任意 $n\ge0$, $F_n$ 都是闭集;
 
-(2) 证明所有 $F_n$ 的并包含 $\left(0,\infty\right)$;
+(2) 证明所有 $F_n$ 的并包含 $(0,\infty)$;
 
-(3) 利用 Baire 纲定理证明 $\lim_{x\to\infty}f\left(x\right)=0$.
+(3) 利用 Baire 纲定理证明 $\lim_{x\to\infty}f(x)=0$.
 
 2024 年卷 A 题四.
 
 ### 解答 7.1
 
-(1) 由**定义 1.8 (连续映射)** 与**定义 1.3 (闭集)**, 因 $f$ 连续, 每个 $f^{-1}\left(\left[-\varepsilon,\varepsilon\right]\right)$ 是 $\mathbb{R}_{\ge0}$ 中的闭集. 于是 $F_n=\bigcap_{p\ge{}n}f^{-1}\left(\left[-\varepsilon,\varepsilon\right]\right)$ 是可数个闭集之交, 由**命题 1.4 (闭集的运算)** 闭. $\blacksquare$
+(1) 由**定义 1.8 (连续映射)** 与**定义 1.3 (闭集)**, 因 $f$ 连续, 每个 $f^{-1}([-\varepsilon,\varepsilon])$ 是 $\mathbb{R}_{\ge0}$ 中的闭集. 于是 $F_n=\bigcap_{p\ge{}n}f^{-1}([-\varepsilon,\varepsilon])$ 是可数个闭集之交, 由**命题 1.4 (闭集的运算)** 闭. $\blacksquare$
 
-(2) 设 $x>0$. 由假设 $f\left(px\right)\to0$, 故对上述 $\varepsilon$ 存在 $n_x$ 使 $p\ge{}n_x$ 时 $\left|f\left(px\right)\right|\le\varepsilon$, 即 $x\in{}F_{n_x}$. 任意的 $x>0$ 均满足, 故 $\left(0,\infty\right)\subset\bigcup_nF_n$. $\blacksquare$
+(2) 设 $x>0$. 由假设 $f(px)\to0$, 故对上述 $\varepsilon$ 存在 $n_x$ 使 $p\ge{}n_x$ 时 $|f(px)|\le\varepsilon$, 即 $x\in{}F_{n_x}$. 任意的 $x>0$ 均满足, 故 $(0,\infty)\subset\bigcup_nF_n$. $\blacksquare$
 
-(3) 设 $\varepsilon>0$. 记 $G_n=F_n\cap\left[1,\infty\right)$. 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 与**定理 4.6 (完备空间的闭子集完备)**, $\left[1,\infty\right)$ 完备. 由 (2) 知 $\bigcup_nG_n\supset\left[1,\infty\right)$, 故由**推论 4.11 (Baire 纲定理)**, 存在 $1\le{}c<{}d$ 使 $\left(c,d\right)\subset{}G_N\subset{}F_N$. 对 $x>Nc$, 区间 $\left(\frac{x}{d},\frac{x}{c}\right)$ 长度为正, 取其中的整数 $p\ge{}N$, 则 $\frac{x}{p}\in\left(c,d\right)\subset{}F_N$, 且 $p\ge{}N$, 故由 $F_N$ 的定义 $\left|f\left(x\right)\right|=\left|f\left(p\cdot\frac{x}{p}\right)\right|\le\varepsilon$. 于是对每个 $\varepsilon>0$ 存在 $X=Nc$ 使 $x>X$ 时 $\left|f\left(x\right)\right|\le\varepsilon$, 即 $\lim_{x\to\infty}f\left(x\right)=0$. $\blacksquare$
+(3) 设 $\varepsilon>0$. 记 $G_n=F_n\cap[1,\infty)$. 由**命题 4.8 ($\mathbb{R}^n$ 完备)** 与**定理 4.6 (完备空间的闭子集完备)**, $[1,\infty)$ 完备. 由 (2) 知 $\bigcup_nG_n\supset[1,\infty)$, 故由**推论 4.11 (Baire 纲定理)**, 存在 $1\le{}c<{}d$ 使 $(c,d)\subset{}G_N\subset{}F_N$. 对 $x>Nc$, 区间 $(\frac{x}{d},\frac{x}{c})$ 长度为正, 取其中的整数 $p\ge{}N$, 则 $\frac{x}{p}\in(c,d)\subset{}F_N$, 且 $p\ge{}N$, 故由 $F_N$ 的定义 $|f(x)|=|f(p\cdot\frac{x}{p})|\le\varepsilon$. 于是对每个 $\varepsilon>0$ 存在 $X=Nc$ 使 $x>X$ 时 $|f(x)|\le\varepsilon$, 即 $\lim_{x\to\infty}f(x)=0$. $\blacksquare$

@@ -6,15 +6,15 @@
 
 > **定义 1.8 (连续映射)**
 > 
-> 称 $f:X\to{}Y$ 连续, 若对任意开集 $U\subset{}Y$, 原像 $f^{-1}\left(U\right)$ 是 $X$ 中的开集. (讲义第 1 讲, p14)
+> 称 $f:X\to{}Y$ 连续, 若对任意开集 $U\subset{}Y$, 原像 $f^{-1}(U)$ 是 $X$ 中的开集. (讲义第 1 讲, p14)
 
 > **命题 1.14 (连续函数构成代数)**
 > 
-> 设 $C\left(X\right)$ 是 $X$ 上连续实值函数之集, 则它对加法与乘法封闭, 含常值 $1$, 且绝对值仍连续. (讲义第 1 讲, p22)
+> 设 $C(X)$ 是 $X$ 上连续实值函数之集, 则它对加法与乘法封闭, 含常值 $1$, 且绝对值仍连续. (讲义第 1 讲, p22)
 
 > **定理 2.2 (连续像连通)**
 > 
-> 若 $f:X\to{}Y$ 连续且 $X$ 连通, 则 $f\left(X\right)$ 连通. (讲义第 2 讲, p14)
+> 若 $f:X\to{}Y$ 连续且 $X$ 连通, 则 $f(X)$ 连通. (讲义第 2 讲, p14)
 
 > **定义 2.3 (凸集)**
 > 
@@ -38,41 +38,41 @@
 
 ## 3.1 (周期连续函数的中点等值问题)
 
-设 $f:\left[0,1\right]\to\mathbb{R}$ 是一个连续函数并且 $f\left(0\right)=f\left(1\right)$.
+设 $f:[0,1]\to\mathbb{R}$ 是一个连续函数并且 $f(0)=f(1)$.
 
-(1) 证明存在 $x\in\left[0,\frac{1}{2}\right]$ 使得 $f\left(x\right)=f\left(x+\frac{1}{2}\right)$;
+(1) 证明存在 $x\in[0,\frac{1}{2}]$ 使得 $f(x)=f(x+\frac{1}{2})$;
 
-(2) 证明对于任意的整数 $n\ge2$, 存在 $x\in\left[0,1-\frac{1}{n}\right]$ 使得 $f\left(x\right)=f\left(x+\frac{1}{n}\right)$;
+(2) 证明对于任意的整数 $n\ge2$, 存在 $x\in[0,1-\frac{1}{n}]$ 使得 $f(x)=f(x+\frac{1}{n})$;
 
-(3) 证明存在一个连续函数 $f:\left[0,1\right]\to\mathbb{R}$, 使得对于任意的 $x\in\left[0,\frac{3}{5}\right]$ 都有 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$.
+(3) 证明存在一个连续函数 $f:[0,1]\to\mathbb{R}$, 使得对于任意的 $x\in[0,\frac{3}{5}]$ 都有 $f(x)\neq{}f(x+\frac{2}{5})$.
 
 2024 年卷 B 题一.
 
 ### 解答 3.1
 
-(1) 令 $g\left(x\right)=f\left(x\right)-f\left(x+\frac12\right)$, $x\in[0,\frac12]$, 由于 $f\left(0\right)=f\left(1\right)$, 则 $g\left(0\right)=f\left(0\right)-f\left(\frac12\right)$, $g\left(\frac12\right)=f\left(\frac12\right)-f\left(1\right)=f\left(\frac12\right)-f\left(0\right)=-g\left(0\right)$, 则 $g\left(0\right)+g\left(\frac{1}{2}\right)=0$. 若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则 $g\left(0\right)$ 与 $g\left(\frac{1}{2}\right)$ 异号. 由介值定理知存在 $x$ 使 $g\left(x\right)=0$, 即 $f\left(x\right)=f\left(x+\frac{1}{2}\right)$. $\blacksquare$
+(1) 令 $g(x)=f(x)-f(x+\frac12)$, $x\in[0,\frac12]$, 由于 $f(0)=f(1)$, 则 $g(0)=f(0)-f(\frac12)$, $g(\frac12)=f(\frac12)-f(1)=f(\frac12)-f(0)=-g(0)$, 则 $g(0)+g(\frac{1}{2})=0$. 若 $g(0)=0$, 则 $x=0$ 即为所求; 否则 $g(0)$ 与 $g(\frac{1}{2})$ 异号. 由介值定理知存在 $x$ 使 $g(x)=0$, 即 $f(x)=f(x+\frac{1}{2})$. $\blacksquare$
 
-(2) 令 $g\left(x\right)=f\left(x\right)-f\left(x+\frac{1}{n}\right)$, 定义在 $\left[0,1-\frac{1}{n}\right]$ 上. 累加得 $\sum_{j=0}^{n-1}g\left(\frac{j}{n}\right)=\sum_{j=0}^{n-1}\left(f\left(\frac{j}{n}\right)-f\left(\frac{j+1}{n}\right)\right)=f\left(0\right)-f\left(1\right)=0$. 若 $g\left(0\right)=0$, 则 $x=0$ 即为所求; 否则由介值定理知存在 $x$ 使 $g\left(x\right)=0$. $\blacksquare$
+(2) 令 $g(x)=f(x)-f(x+\frac{1}{n})$, 定义在 $[0,1-\frac{1}{n}]$ 上. 累加得 $\sum_{j=0}^{n-1}g(\frac{j}{n})=\sum_{j=0}^{n-1}(f(\frac{j}{n})-f(\frac{j+1}{n}))=f(0)-f(1)=0$. 若 $g(0)=0$, 则 $x=0$ 即为所求; 否则由介值定理知存在 $x$ 使 $g(x)=0$. $\blacksquare$
 
-(3) 因为任意个 $\frac25$ 相加都不为 $1$, 因此无法仿照 (2) 使用望远镜级数, 进而结论失效. 具体地, 构造 $f\left(x\right)=x$ 为以 $0,\frac{1}{5},\frac{2}{5},\frac{3}{5},\frac{4}{5},1$ 为节点的分段线性函数, 节点处的取值依次为 $0,2,-1,1,-3,0$. 它连续且 $f\left(0\right)=f\left(1\right)=0$. 计算易得 $g\left(x\right)=f\left(x\right)-f\left(x+\frac25\right)$ 恒正, 故 $f\left(x\right)\neq{}f\left(x+\frac{2}{5}\right)$ 对一切 $x\in\left[0,\frac{3}{5}\right]$ 成立. $\blacksquare$
+(3) 因为任意个 $\frac25$ 相加都不为 $1$, 因此无法仿照 (2) 使用望远镜级数, 进而结论失效. 具体地, 构造 $f(x)=x$ 为以 $0,\frac{1}{5},\frac{2}{5},\frac{3}{5},\frac{4}{5},1$ 为节点的分段线性函数, 节点处的取值依次为 $0,2,-1,1,-3,0$. 它连续且 $f(0)=f(1)=0$. 计算易得 $g(x)=f(x)-f(x+\frac25)$ 恒正, 故 $f(x)\neq{}f(x+\frac{2}{5})$ 对一切 $x\in[0,\frac{3}{5}]$ 成立. $\blacksquare$
 
 
 ## 3.2 (紧凸集上非扩张映射的不动点)
 
-考虑一个赋范线性空间 $E$ 及其中的一个紧致的子集 $K\subset{}E$. 假设 $K$ 还是凸的. 假设 $f:K\to{}K$ 是一个连续映射并且对于任意 $x,y\in{}K$, $\left|f\left(x\right)-f\left(y\right)\right|\le\left|x-y\right|$.
+考虑一个赋范线性空间 $E$ 及其中的一个紧致的子集 $K\subset{}E$. 假设 $K$ 还是凸的. 假设 $f:K\to{}K$ 是一个连续映射并且对于任意 $x,y\in{}K$, $|f(x)-f(y)|\le|x-y|$.
 
-(1) 证明如果条件改为对任意 $x,y\in{}K$ 有 $\left|f\left(x\right)-f\left(y\right)\right|<\left|x-y\right|$, 那么 $f$ 一定至少有一个不动点;
+(1) 证明如果条件改为对任意 $x,y\in{}K$ 有 $|f(x)-f(y)|<|x-y|$, 那么 $f$ 一定至少有一个不动点;
 
-(2) 取定 $a\in{}K$. 证明对任意 $n\ge1$, 函数 $f_n\left(x\right)=\frac{1}{n}a+\left(1-\frac{1}{n}\right)f\left(x\right)$ 是从 $K$ 到 $K$ 的映射, 且对任意 $n\ge1$, $f_n$ 至少有一个不动点 $x_n\in{}K$;
+(2) 取定 $a\in{}K$. 证明对任意 $n\ge1$, 函数 $f_n(x)=\frac{1}{n}a+(1-\frac{1}{n})f(x)$ 是从 $K$ 到 $K$ 的映射, 且对任意 $n\ge1$, $f_n$ 至少有一个不动点 $x_n\in{}K$;
 
-(3) 运用数列 $\left\{x_n\right\}$ 及 $K$ 的紧性证明满足最初题设条件的 $f$ 也有一个不动点.
+(3) 运用数列 $\{x_n\}$ 及 $K$ 的紧性证明满足最初题设条件的 $f$ 也有一个不动点.
 
 2024 年卷 A 题三.
 
 ### 解答 3.2
 
-(1) 令 $g\left(x\right)=\left|f\left(x\right)-x\right|$, $f$ 连续, 故 $g$ 连续. 由**定理 3.7 (紧集上的极值)**, $g$ 在紧集 $K$ 上取到最小值 $m$ 于某 $x_0\in{}K$. 若 $m>0$, 则 $g\left(f\left(x_0\right)\right)=\left|f\left(f\left(x_0\right)\right)-f\left(x_0\right)\right|<\left|f\left(x_0\right)-x_0\right|=m$, 与 $m$ 的最小性矛盾. 故 $m=0$, 即 $f\left(x_0\right)=x_0$. $\blacksquare$
+(1) 令 $g(x)=|f(x)-x|$, $f$ 连续, 故 $g$ 连续. 由**定理 3.7 (紧集上的极值)**, $g$ 在紧集 $K$ 上取到最小值 $m$ 于某 $x_0\in{}K$. 若 $m>0$, 则 $g(f(x_0))=|f(f(x_0))-f(x_0)|<|f(x_0)-x_0|=m$, 与 $m$ 的最小性矛盾. 故 $m=0$, 即 $f(x_0)=x_0$. $\blacksquare$
 
-(2) 由**定义 2.3 (凸集)**, $K$ 凸, 而 $f_n\left(x\right)$ 是 $a$ 与 $f\left(x\right)$ 的凸组合, 故 $f_n\left(x\right)\in{}K$. 又 $\left|f_n\left(x\right)-f_n\left(y\right)\right|=\left(1-\frac{1}{n}\right)\left|f\left(x\right)-f\left(y\right)\right|\le\left(1-\frac{1}{n}\right)\left|x-y\right|<\left|x-y\right|$ 对 $x\neq{}y$ 成立, 由 (1) 得 $f_n$ 有不动点 $x_n\in{}K$. $\blacksquare$
+(2) 由**定义 2.3 (凸集)**, $K$ 凸, 而 $f_n(x)$ 是 $a$ 与 $f(x)$ 的凸组合, 故 $f_n(x)\in{}K$. 又 $|f_n(x)-f_n(y)|=(1-\frac{1}{n})|f(x)-f(y)|\le(1-\frac{1}{n})|x-y|<|x-y|$ 对 $x\neq{}y$ 成立, 由 (1) 得 $f_n$ 有不动点 $x_n\in{}K$. $\blacksquare$
 
-(3) 由**定理 4.3 (度量空间中紧与序列紧)**, 紧集 $K$ 中的序列 $\left\{x_n\right\}$ 有子列 $x_{n_k}\to{}x\in{}K$. 由 $f$ 连续, $f\left(x_{n_k}\right)\to{}f\left(x\right)$. 由 (2) 知 $f\left(x_{n_k}\right)=x_{n_k}$, 于是 $\left|x-f\left(x\right)\right|=\lim_{k\to\infty}\left|x_{n_k}-f\left(x_{n_k}\right)\right|=0$, 即 $f\left(x\right)=x$. $\blacksquare$
+(3) 由**定理 4.3 (度量空间中紧与序列紧)**, 紧集 $K$ 中的序列 $\{x_n\}$ 有子列 $x_{n_k}\to{}x\in{}K$. 由 $f$ 连续, $f(x_{n_k})\to{}f(x)$. 由 (2) 知 $f(x_{n_k})=x_{n_k}$, 于是 $|x-f(x)|=\lim_{k\to\infty}|x_{n_k}-f(x_{n_k})|=0$, 即 $f(x)=x$. $\blacksquare$
