@@ -1,8 +1,8 @@
 # week2
 
-> **命题 1.1 ($\bb{R}$ 中的连通集与紧集)**
+> **命题 1.1 ($\mathbb{R}$ 中的连通集与紧集)**
 > 
-> $\bb{R}$ 的子集连通当且仅当它是区间; 紧当且仅当它闭且有界. (讲义第 1 讲, p6)
+> $\mathbb{R}$ 的子集连通当且仅当它是区间; 紧当且仅当它闭且有界. (讲义第 1 讲, p6)
 
 > **命题 1.9 (连续的复合与基上的判定)**
 > 
@@ -30,11 +30,11 @@
 
 > **定义 2.3 (凸集)**
 > 
-> 称 $K\subset\bb{R}^n$ 凸, 若 $K$ 中任意两点之间的连线段含于 $K$; 凸集对凸组合封闭, 即 $\sum_i\lambda_ix_i\in{}K$ 只要 $x_i\in{}K$, $\lambda_i\ge0$, $\sum_i\lambda_i=1$. (讲义第 2 讲, p16)
+> 称 $K\subset\mathbb{R}^n$ 凸, 若 $K$ 中任意两点之间的连线段含于 $K$; 凸集对凸组合封闭, 即 $\sum_i\lambda_ix_i\in{}K$ 只要 $x_i\in{}K$, $\lambda_i\ge0$, $\sum_i\lambda_i=1$. (讲义第 2 讲, p16)
 
 > **命题 2.4 (凸集路径连通)**
 > 
-> $\bb{R}^n$ 中的凸集路径连通, 从而连通. (讲义第 2 讲, p16)
+> $\mathbb{R}^n$ 中的凸集路径连通, 从而连通. (讲义第 2 讲, p16)
 
 > **定理 2.5 (路径连通蕴含连通)**
 > 
@@ -46,24 +46,24 @@
 
 ## 2.1 (差商的像与导函数的值域)
 
-考虑一个可微的函数 $f:\bb{R}\to\bb{R}$, 不假设 $f'$ 连续. 考虑 $\bb{R}$ 上的非平凡开区间 $I$.
+考虑一个可微的函数 $f:\mathbb{R}\to\mathbb{R}$, 不假设 $f'$ 连续. 考虑 $\mathbb{R}$ 上的非平凡开区间 $I$.
 
 (1) 考虑集合 $A=\{(x,y)\in{}I^2:x<{}y\}$. 证明 $A$ 在最自然的拓扑下是连通集;
 
-(2) 考虑在 $A$ 上定义的实函数 $F(x,y)=\fr{f(x)-f(y)}{x-y}$. 证明 $\Gamma=F(A)$ 是 $\bb{R}$ 中的连通集;
+(2) 考虑在 $A$ 上定义的实函数 $F(x,y)=\frac{f(x)-f(y)}{x-y}$. 证明 $\Gamma=F(A)$ 是 $\mathbb{R}$ 中的连通集;
 
 (3) 证明 $\Gamma\subset{}f'(I)\subset\bar{\Gamma}$;
 
-(4) 证明 $f'(I)$ 是 $\bb{R}$ 中的区间.
+(4) 证明 $f'(I)$ 是 $\mathbb{R}$ 中的区间.
 
 2024 年卷 A 题一.
 
 ### 解答 2.1
 
-(1) $I\times{}I$ 上最自然的拓扑即乘积拓扑. 由**定义 2.3 (凸集)**, 设 $(x_1,y_1),(x_2,y_2)\in{}A$, $t\in[0,1]$. 则 $(1-t)x_1+tx_2<(1-t)y_1+ty_2$, 故 $((1-t)x_1+tx_2,(1-t)y_1+ty_2)\in{}A$, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通. $\bq$
+(1) $I\times{}I$ 上最自然的拓扑即乘积拓扑. 由**定义 2.3 (凸集)**, 设 $(x_1,y_1),(x_2,y_2)\in{}A$, $t\in[0,1]$. 则 $(1-t)x_1+tx_2<(1-t)y_1+ty_2$, 故 $((1-t)x_1+tx_2,(1-t)y_1+ty_2)\in{}A$, $A$ 凸; 由**命题 2.4 (凸集路径连通)** $A$ 路径连通; 由**定理 2.5 (路径连通蕴含连通)** $A$ 连通. $\blacksquare$
 
-(2) $f$ 可微故 $F(x,y)=\fr{f(x)-f(y)}{x-y}$ 连续. 由 (2) 知 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F(A)$ 连通. $\bq$
+(2) $f$ 可微故 $F(x,y)=\frac{f(x)-f(y)}{x-y}$ 连续. 由 (2) 知 $A$ 连通, 由**定理 2.2 (连续像连通)** $\Gamma=F(A)$ 连通. $\blacksquare$
 
-(3) ($\Gamma\subset{}f'(I)$) 由微分中值定理, 存在 $c\in(x,y)\in{}A\subset{}I$ 使 $F(x,y)=\fr{f(x)-f(y)}{x-y}=f'(c)$, 故 $\Gamma\subset{}f'(I)$. $\bq$ ($f'(I)\subset\bar{\Gamma}$) 设 $x\in{}I$. 由导数定义, 存在 $y_n\in{}I\setminus\{x\}$ 使 $y_n\to{}x$ 使得 $f'(x)=\lim_{n\to\infty}\fr{f(x)-f(y_n)}{x-y_n}=\lim_{n\to\infty}F(x,y_n)\in\bar{\Gamma}$. $\bq$
+(3) ($\Gamma\subset{}f'(I)$) 由微分中值定理, 存在 $c\in(x,y)\in{}A\subset{}I$ 使 $F(x,y)=\frac{f(x)-f(y)}{x-y}=f'(c)$, 故 $\Gamma\subset{}f'(I)$. $\blacksquare$ ($f'(I)\subset\bar{\Gamma}$) 设 $x\in{}I$. 由导数定义, 存在 $y_n\in{}I\setminus\{x\}$ 使 $y_n\to{}x$ 使得 $f'(x)=\lim_{n\to\infty}\frac{f(x)-f(y_n)}{x-y_n}=\lim_{n\to\infty}F(x,y_n)\in\bar{\Gamma}$. $\blacksquare$
 
-(4) 由 (3), $\Gamma$ 与 $\bar{\Gamma}$ 均是区间, 则 $f'(I)$ 也是区间. $\bq$
+(4) 由 (3), $\Gamma$ 与 $\bar{\Gamma}$ 均是区间, 则 $f'(I)$ 也是区间. $\blacksquare$
