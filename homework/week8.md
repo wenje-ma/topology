@@ -2,7 +2,7 @@
 
 ## 8.1 (倒数度量)
 
-考虑在 $x,y\in(0,\infty)$ 上定义的函数 $\delta(x,y)=\lvert\frac{1}{x}-\frac{1}{y}\rvert$.
+考虑在 $x,y\in(0,\infty)$ 上定义的函数 $\delta(x,y)=|\frac{1}{x}-\frac{1}{y}|$.
 
 (1) 证明 $\delta$ 是一个在 $(0,\infty)$ 上的度量;
 
